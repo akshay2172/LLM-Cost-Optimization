@@ -32,12 +32,12 @@ DEMO = Deployment("demo", "demo-v1")
 
 def from_environment() -> dict[str, Deployment]:
     result = {"demo": DEMO}
-    for name in ("openai", "anthropic", "gemini"):
+    for name in ("openai", "anthropic", "gemini", "openrouter"):
         model = os.getenv(f"GATEWAY_{name.upper()}_MODEL")
         if not model:
             continue
         key = os.getenv(f"{name.upper()}_API_KEY")
-        if not key or not re.fullmatch(r"[a-zA-Z0-9._:-]+", model):
+        if not key or not re.fullmatch(r"[a-zA-Z0-9._:/-]+", model):
             raise RuntimeError(f"Check model ID and API key for {name}")
         result[name] = Deployment(name, model, key)
     return result
@@ -45,6 +45,19 @@ def from_environment() -> dict[str, Deployment]:
 
 def _wire(d: Deployment, chat: Chat):
     messages = [m.model_dump() for m in chat.messages]
+    if d.provider == "openrouter":
+        body = {
+            "model": d.model,
+            "messages": messages,
+            "max_tokens": chat.max_tokens,
+        }
+        if chat.temperature is not None:
+            body["temperature"] = chat.temperature
+        return (
+            "https://openrouter.ai/api/v1/chat/completions",
+            {"Authorization": f"Bearer {d.key}"},
+            body,
+        )
     if d.provider == "openai":
         body = {
             "model": d.model,
@@ -131,7 +144,7 @@ def gemini_text(parts):
 
 
 def _parse(provider: str, data: dict) -> Reply:
-    if provider == "openai":
+    if provider in ("openai", "openrouter"):
         if len(data["choices"]) != 1:
             raise ValueError("Expected a single choice")
         choice = data["choices"][0]

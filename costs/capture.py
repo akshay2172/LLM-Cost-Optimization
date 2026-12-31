@@ -23,7 +23,7 @@ def count(data, key):
 def usage(provider, body):
     """No guessing on malformed counts or unsupported billing dimensions."""
     try:
-        if provider == "openai":
+        if provider in ("openai", "openrouter"):
             raw = body["usage"]
             parts = raw.get("prompt_tokens_details")
             if parts is None:
