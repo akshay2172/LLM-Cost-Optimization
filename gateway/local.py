@@ -13,6 +13,7 @@ from costs.capture import Accounting
 from .api import create_app
 from .contracts import Principal
 from .limits import Limits
+from .optimization import Options
 from .providers import DEMO, from_environment
 
 
@@ -47,6 +48,7 @@ def main():
         {token: user},
         deployments,
         admin_key=token if args.admin else None,
+        optimization=Options.configured(deployments),
         accounting=Accounting.configured(),
         limits=Limits.configured(),
     )

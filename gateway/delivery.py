@@ -6,7 +6,7 @@ import time
 
 from fastapi.responses import JSONResponse, Response
 
-from .exchange import exchange
+from .optimization import dispatch
 from .providers import Failure
 
 
@@ -60,6 +60,7 @@ class ChatEvents(Response):
         async def emit(text):
             first = not self.started
             if first:
+                self.meta["model"] = state.model
                 await send(
                     {"type": "http.response.start", "status": 200, "headers": self.raw_headers}
                 )
@@ -73,7 +74,7 @@ class ChatEvents(Response):
 
         try:
             app = self.request.app.state
-            reply = await exchange(
+            reply = await dispatch(
                 app.client,
                 self.deployment,
                 self.payload,

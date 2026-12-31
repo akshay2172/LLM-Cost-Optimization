@@ -20,6 +20,10 @@ def digest(token):
     return hashlib.sha256(token.encode()).digest()
 
 
+class Approval(BaseModel, extra="forbid"):
+    answer: str = Field(min_length=1, max_length=16000)
+
+
 class Grant(BaseModel, extra="forbid"):
     alias: str
     minutes: int = Field(ge=1, le=1440, strict=True)
@@ -64,7 +68,11 @@ class Console:
         meter = state.get("meter")
         lines = meter.lines if meter else []
         amounts = [line.usd for line in lines]
-        price = str(sum(amounts)) if amounts and None not in amounts else None
+        price = (
+            str(sum(amounts))
+            if amounts and None not in amounts
+            else ("0" if record["cache"] in ("exact", "semantic") else None)
+        )
         self.history[state["principal"]].appendleft(
             dict(
                 record,
@@ -95,6 +103,10 @@ class Console:
                     k: dict(model=v.model, provider=v.provider) for k, v in self.deployments.items()
                 },
                 limits=asdict(request.app.state.limiter.limits),
+                small_model=app.state.optimizer.options.small.model
+                if app.state.optimizer and app.state.optimizer.options.small
+                else None,
+                live_cache=bool(app.state.optimizer and app.state.optimizer.db),
                 accounting=self.accounting,
                 ledger=request.state.admin and bool(os.getenv("COST_DATABASE_URL")),
                 redis=request.state.admin and bool(os.getenv("REDIS_URL")),
@@ -119,6 +131,19 @@ class Console:
                     return report(conn, user.tenant, scenario="live")[-30:]
             except (KeyError, psycopg.Error):
                 raise Failure(503, "ledger_unavailable") from None
+
+        @app.post("/console/cache/{identifier}")
+        async def approve(identifier: str, payload: Approval, user: Admin):
+            if not app.state.optimizer or not app.state.optimizer.db:
+                raise Failure(409, "cache_disabled")
+            return await app.state.optimizer.approve(user, identifier, payload.answer)
+
+        @app.delete("/console/cache")
+        async def clear(user: Admin):
+            if not app.state.optimizer:
+                raise Failure(409, "cache_disabled")
+            app.state.optimizer.clear()
+            return {"invalidated": True}
 
         @app.get("/console/keys")
         async def keys(user: Admin):

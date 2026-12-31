@@ -18,6 +18,58 @@ The launcher uses `OPENROUTER_API_KEY` if set. Otherwise it asks for it with a h
 
 On macOS or Linux substitute `python3.12`, `.venv/bin/python` and `npm`. Rebuild after editing the frontend and restart the gateway. A second web server is unnecessary.
 
+## Live caching and verified routing
+
+Start the existing Redis container or use a local Redis instance. In PowerShell at the repository root after the initial build, run
+
+```powershell
+$env:REDIS_URL = "redis://127.0.0.1:6379/0"
+$env:GATEWAY_COST_OUTBOX = "private/usage.sqlite3"
+.\.venv\Scripts\python.exe -m gateway.local --openrouter --admin
+```
+
+Open [Relay](http://127.0.0.1:8000/) and select **auto**. For external apps send `"model": "auto"` with the regular gateway bearer token. The alias is available with OpenRouter configured. Pinning `openrouter` or another provider always bypasses both optimizations. The console initially selects auto when available.
+
+### Check a real cache hit
+
+1. Ask **What is semantic caching?** Inspect the reply and click **Approve for cache** within two minutes only if it is correct, complete, stable and safe to store. This publishes the exact text you received. Authorization, request ID and text digest must match. The server retains up to 128 review tickets with digests. Only an admin can publish a free-form answer.
+2. Click **New chat**. Ask **Define semantic caching** with the same settings. Expect `X-Cache: semantic` and `X-Route: cache`. Repeating the original question in another new chat gives `exact`. Ask **What is not semantic caching?** for a miss.
+3. Use **API access → Invalidate live cache** to revoke all entries and pending reviews across this single worker. Restart also rotates the signing secret. Obsolete data remains in Redis until TTL expiry. The default is 300 seconds, configurable from 1 to 3600 with `GATEWAY_CACHE_TTL`. Use a trusted Redis instance. The stored answer is signed but readable by Redis operators.
+4. For a fully automatic example, ask **2+3**. A clean standalone **5** is independently verified and cached without manual review. Identical simultaneous verifiable requests on one worker serialize around a cache recheck. If the provider adds an explanation, the result is ineligible.
+
+Live matching uses [strict intent rules](cache_lab/policy.py) for a limited set of definitions and equivalent question templates. It preserves the predicate, including quantities and negations. Other approved questions require exact text. There is no live embedding charge. The Policy Lab separately evaluates vector rankings with an additional cosine gate. Its slider only changes the comparison baseline. Neither approach guarantees correctness outside its tested domain.
+
+The cache key includes the tenant, subject, application, authorization epoch, resolved deployment and full settings. Requests with system messages, history, nonzero explicit temperature or delegated temporary keys go straight to the reference. The gateway has no document revision field. Keep RAG traffic pinned unless you have established a trusted revision boundary. A Redis timeout bypasses reuse. Hits have zero provider attempts and no new usage counts. Changing the streaming flag starts a separate partition.
+
+### Enable a cheaper candidate
+
+Your default free model cannot be undercut. To use a paid reference and a cheaper OpenRouter candidate, set the following in the same shell before starting the launcher. Replace both model placeholders. Supply your own verified prices and validity dates. The gateway never fetches prices or switches to paid models automatically.
+
+```powershell
+$env:GATEWAY_OPENROUTER_MODEL = "<reference-model-id>"
+$env:GATEWAY_SMALL_MODEL = "<candidate-model-id>"
+$env:GATEWAY_COST_OUTBOX = "private/usage.sqlite3"
+$env:GATEWAY_COST_RATES = "private/rates.json"
+```
+
+The following is a schema example for `private/rates.json` with fictional USD rates per million tokens. Replace both model IDs, dates and amounts. Version IDs must be unique.
+
+```json
+[
+  {"version":"reference-1","provider":"openrouter","model":"<reference-model-id>","start":"2026-01-01T00:00:00Z","end":"2027-01-01T00:00:00Z","input":"4","output":"8"},
+  {"version":"candidate-1","provider":"openrouter","model":"<candidate-model-id>","start":"2026-01-01T00:00:00Z","end":"2027-01-01T00:00:00Z","input":"1","output":"2"}
+]
+```
+
+Both active rates must be strictly lower. Missing, tied or expired rates preserve the reference. Supported live tasks include bounded integer arithmetic, ASCII case conversion and integer sorting. Try `What is 27 * 14? Answer only the number.`, `uppercase: example` and `sort ascending: 9, 1, 8`. Use a new conversation for each test. The gateway buffers the candidate answer, checks it against an independent calculation and releases only a correct complete result. Check `X-Route` for `verified_small` or `reference_fallback`. Wrong, truncated and selected unavailable responses fall back before any candidate text is sent. Ambiguous timeouts and other errors propagate. The reference can still be wrong. Direct computation would be cheaper for these examples if model output were unnecessary.
+
+Lower token prices do not guarantee a lower bill. Fallback may incur two charges. The outbox records both attempts. Hits and reroutes lack an observed unoptimized comparison, so their baseline and net savings remain unknown. The offline classification experiment uses a separate task contract and does not authorize live classification.
+
+### Evaluation
+
+On the recorded holdout, each MiniLM replay accepted 2 of 36 reusable paraphrases and made 0 false hits across 84 non-exact cases. The low recall is intentional. The recorded routing policy used the small model on 3 of 24 holdout cases, with one gain and no observed losses. Those results do not measure live OpenRouter quality. Run `python -m pytest -q tests/test_live.py` with a disposable Redis URL for the live-path mock-provider tests.
+
+
 ### Launch modes
 
 - `python -m gateway.local` runs the demo. Add `--openrouter` to enable a real model. The launcher creates a fresh local identity token on each start and ignores `GATEWAY_KEYS_JSON`. Add `--admin` only for a trusted operator of the local tenant.
@@ -27,8 +79,8 @@ On macOS or Linux substitute `python3.12`, `.venv/bin/python` and `npm`. Rebuild
 ### Tools in the console
 
 - **Playground** renders Markdown, math, tables and highlighted code. Try streaming and buffered responses, copy code, stop a stream or retry. A length warning means output was truncated. Retry sends another request. Failed or stopped exchanges are excluded from follow-up context.
-- **Analytics and request log** show measured latency, time to first text, finish reason, usage, retries and rate-card estimates when available. A dash means unavailable. `X-Cache: bypass` is expected. Live chat always calls the selected deployment, except the local demo. This release makes no live savings claim.
-- **Policy lab** replays recorded development cases using both encoder options, your current [cache](cache_lab/policy.py) and [routing](routing_lab/policy.py) functions, and the existing compression variants. Change the cutoff and run the comparison to inspect false hits. Threshold changes only affect the diagnostic cosine baseline. The starter policies abstain. Restart after editing Python. Keep the holdout separate for evaluation.
+- **Analytics and request log** show measured latency, time to first text, finish reason, usage, retries and rate-card estimates when available. A dash means unavailable. See the live cache and routing guide above for decision codes.
+- **Policy lab** replays recorded development cases using both encoder options, your current [cache](cache_lab/policy.py) and [routing](routing_lab/policy.py) functions, and the existing compression variants. Change the cutoff and run the comparison to inspect false hits. Threshold changes only affect the diagnostic cosine baseline. Restart after editing Python. Keep the holdout separate for evaluation.
 - **API access** provides a Python example. Set `GATEWAY_TOKEN` in the calling process. Admins can issue up to 20 temporary, single-alias chat keys for 1–1440 minutes. They share the issuer's identity, billing and rate limits. Revocation blocks new requests. Keys expire on restart and cannot use console endpoints.
 
 ### Optional Redis and PostgreSQL
@@ -43,7 +95,7 @@ $env:GATEWAY_COST_OUTBOX = 'private/usage.sqlite3'
 .\.venv\Scripts\python.exe -m gateway.local --openrouter --admin
 ```
 
-Redis Search is needed only for the sandbox. Load two server-defined fixtures, inspect their deadlines, quarantine one or invalidate the scope. Reloading examples replaces only the sandbox. It uses a unique index, synthetic vectors and temporary entries. Stop the server normally for index cleanup. There is no endpoint for uploading arbitrary answers.
+The live cache uses ordinary Redis keys. Redis Search is needed for the sandbox. Load two server-defined fixtures, inspect their deadlines, quarantine one or invalidate the scope. Reloading examples replaces only the sandbox. It uses a unique index, synthetic vectors and temporary entries. Stop the server normally for index cleanup. There is no endpoint for uploading arbitrary answers.
 
 For daily reports run `.\.venv\Scripts\python.exe -m costs flush` from the same directory with the same database and outbox environment variables, then refresh Analytics. PostgreSQL shows up to 30 reported UTC days of tenant-wide `live` events. Set `GATEWAY_COST_RATES` to your verified rate book for estimates. Unpriced attempts, missing baselines or unallocated overhead can make net savings unknown. The ledger includes embedding charges when present. [Accounting details](PHASE4.md).
 
@@ -54,9 +106,9 @@ Run `python -m pytest -q` and `python -m pytest -q exercises/safety_spec.py`. Th
 ## Phase 7 migration results
 
 
-**The Redis migration worked. Semantic serving stays off.** Two 384-dimensional encoders returned the same nearest FAQ on all 84 held-out non-exact questions. At a fixed cosine cutoff of 0.92, seven decisions changed. One change would have reused a three-tile answer for a four-tile request.
+**The Redis migration worked. Unrestricted vector-only serving stays off.** Two 384-dimensional encoders returned the same nearest FAQ on all 84 held-out non-exact questions. At a fixed cosine cutoff of 0.92, seven decisions changed. One change would have reused a three-tile answer for a four-tile request.
 
-This cumulative release covers problem 13. It includes the complete Phase 6 gateway and labs. Extract into a new folder. Preserve your own edits to [cache_lab/policy.py](cache_lab/policy.py) and [routing_lab/policy.py](routing_lab/policy.py). The starter policy functions remain available for your exercises. All migration work happens in an isolated lab. No request to the gateway can switch indexes, admit an answer or trigger an embedding job.
+The historical Phase 7 results below describe the isolated index migration rehearsal. Live approved responses use a separate Redis namespace.
 
 ## First run
 
@@ -186,7 +238,7 @@ python -m cache_lab.evaluate --encoder both --details
 python -m routing_lab.evaluate --details
 ```
 
-With both service URLs unset, 344 infrastructure tests pass and 88 integration tests skip. With Redis Search and PostgreSQL enabled, 432 pass, including 52 Phase 7 checks. See [PHASE4.md](PHASE4.md) for the dedicated PostgreSQL test setup. The 56 additional safety checks pass. The final two practice suites have four intentionally unmet expectations in the starter. You implement exact reuse, valid paraphrase reuse, admission of an approved FAQ and eligible cheaper-model selection.
+See [PHASE4.md](PHASE4.md) for the dedicated PostgreSQL test setup. The infrastructure tests and all three policy suites should pass with the required services running.
 
 ## Project map
 

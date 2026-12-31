@@ -17,9 +17,9 @@ from costs.capture import Accounting, Meter
 from .console import Console
 from .contracts import GatewayChat, Principal
 from .delivery import ChatEvents, json_error
-from .exchange import exchange
 from .limits import Limiter, Limits
 from .metadata import Metadata
+from .optimization import Optimizer, Options, dispatch
 from .providers import Deployment, Failure
 
 bearer = HTTPBearer(auto_error=False)
@@ -30,6 +30,7 @@ def create_app(
     deployments: dict[str, Deployment],
     transport: httpx.AsyncBaseTransport | None = None,
     *,
+    optimization: Options | None = None,
     admin_key: str | None = None,
     accounting: Accounting | None = None,
     limits: Limits | None = None,
@@ -42,6 +43,13 @@ def create_app(
         ]:
             if not label.strip() or "\x00" in label or len(label) > 256:
                 raise ValueError("Invalid accounting identifier in gateway configuration")
+    optimizer = None
+    if optimization:
+        if "auto" in deployments:
+            raise ValueError("auto is reserved for automatic selection")
+        reference = deployments[optimization.reference]
+        optimizer = Optimizer(optimization, reference)
+        deployments = {"auto": reference, **deployments}
     console = Console(keys, deployments, admin_key, accounting)
 
     async def authenticate(
@@ -61,10 +69,13 @@ def create_app(
             app.state.client = client
             app.state.limiter = Limiter(limits or Limits())
             async with console.resources:
+                if optimizer and optimizer.db:
+                    console.resources.push_async_callback(optimizer.db.aclose)
                 yield
 
     app = FastAPI(title="LLM Gateway", lifespan=lifespan)
 
+    app.state.optimizer = optimizer
     app.add_middleware(Metadata, console=console)
     console.register(app, authenticate)
 
@@ -97,6 +108,7 @@ def create_app(
             raise Failure(400, "unknown_model_alias")
         if request.state.allowed_alias and payload.model != request.state.allowed_alias:
             raise Failure(403, "model_not_allowed")
+        request.state.optimizer = optimizer if payload.model == "auto" else None
         request.state.alias = payload.model
         request.state.model = deployment.model
         request.state.provider = deployment.provider
@@ -110,7 +122,7 @@ def create_app(
             return ChatEvents(request, payload, deployment, principal.tenant, meter)
         finish = None
         try:
-            reply = await exchange(
+            reply = await dispatch(
                 request.app.state.client,
                 deployment,
                 payload,
@@ -129,7 +141,7 @@ def create_app(
             "id": "chatcmpl-" + request.state.request_id,
             "created": int(time.time()),
             "object": "chat.completion",
-            "model": deployment.model,
+            "model": request.state.model,
             "choices": [
                 {
                     "index": 0,

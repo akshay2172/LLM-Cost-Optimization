@@ -112,6 +112,42 @@ function Fixtures({ client }: { client: Client }) {
     </Panel>
   );
 }
+function LiveControls({ client }: { client: Client }) {
+  const [status, set] = useState("");
+  async function clear() {
+    if (
+      !confirm(
+        "Invalidate all live cache entries and pending reviews across all tenants on this worker?",
+      )
+    )
+      return;
+    try {
+      await api(client.key, "cache", "DELETE");
+      set("Live entries invalidated.");
+    } catch (e) {
+      set((e as Error).message);
+    }
+  }
+  return (
+    <Panel title="Live optimization">
+      <p>
+        {client.info.live_cache
+          ? "Redis configured · Approved single-turn responses only"
+          : "Set REDIS_URL to enable reuse"}{" "}
+        ·{" "}
+        {client.info.small_model
+          ? "Candidate model " +
+            client.info.small_model +
+            " requires lower active input and output rates."
+          : "No cheaper deployment configured."}
+      </p>
+      {client.info.live_cache && client.info.admin && (
+        <button onClick={clear}>Invalidate live cache</button>
+      )}
+      <small>{status}</small>
+    </Panel>
+  );
+}
 export function Lab({ client }: { client: Client }) {
   const [encoder, set] = useState("l6"),
     [threshold, slide] = useState(0.92),
@@ -300,10 +336,12 @@ export function Access({ client, alias }: { client: Client; alias: string }) {
           {info.limits.deadline_s}s deadline
         </p>
         <small>
-          Accounting {info.accounting ? "enabled" : "disabled"} · Explicit model
-          selection
+          Accounting {info.accounting ? "enabled" : "disabled"} · Choose auto
+          for optimization, or pin a provider. Delegated keys use the reference
+          model for auto.
         </small>
       </Panel>
+      {info.models.auto && <LiveControls client={client} />}
       <Panel title="Integration">
         <div className="flex wrap">
           <select

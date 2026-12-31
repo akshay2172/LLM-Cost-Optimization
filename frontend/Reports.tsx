@@ -110,6 +110,9 @@ export function Reports({ client, logs }: { client: Client; logs: boolean }) {
   const [filter, search] = useState(""),
     [selected, show] = useState(""),
     [status, choose] = useState("");
+  const exact = rows.filter((r) => r.cache === "exact").length;
+  const semantic = rows.filter((r) => r.cache === "semantic").length;
+  const lookups = rows.filter((r) => r.cache !== "bypass").length;
   const outcome = (r: Row) => r.outcome || String(r.status || "interrupted");
   const match = rows.filter(
     (r) =>
@@ -214,8 +217,22 @@ export function Reports({ client, logs }: { client: Client; logs: boolean }) {
           </Panel>
           <Panel title="Cache activity">
             <p>
-              {rows.filter((r) => r.cache === "bypass").length} bypassed · Hit
-              rate unavailable because live lookup is disabled.
+              {exact} exact · {semantic} semantic · {lookups - exact - semantic}{" "}
+              misses · {rows.length - lookups} bypassed
+              {" · "}Hit rate{" "}
+              {lookups
+                ? (((exact + semantic) * 100) / lookups).toFixed(1) + "%"
+                : "—"}
+            </p>
+            <p>
+              {
+                rows.filter(
+                  (r) => r.route === "verified_small" && r.outcome === "stop",
+                ).length
+              }{" "}
+              verified small-model responses ·{" "}
+              {rows.filter((r) => r.route === "reference_fallback").length}{" "}
+              fallbacks
             </p>
           </Panel>
           <Ledger client={client} />
@@ -290,8 +307,8 @@ export function Reports({ client, logs }: { client: Client; logs: boolean }) {
                 <CopyText text={detail.request_id} />
               </div>
               <p>
-                HTTP {detail.status} ·{" "}
-                {detail.stream ? "Streaming" : "Buffered"} ·{" "}
+                Route {detail.route?.replaceAll("_", " ")} · HTTP{" "}
+                {detail.status} · {detail.stream ? "Streaming" : "Buffered"} ·{" "}
                 {detail.attempts ?? 0} attempts · First text{" "}
                 {ms(detail.first_text_ms)}
               </p>

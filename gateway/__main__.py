@@ -9,6 +9,7 @@ from costs.capture import Accounting
 from .api import create_app
 from .contracts import Principal
 from .limits import Limits
+from .optimization import Options
 from .providers import DEMO, from_environment
 
 
@@ -34,6 +35,7 @@ def main():
             keys,
             deployments,
             admin_key=os.getenv("GATEWAY_CONSOLE_ADMIN_KEY") if config else None,
+            optimization=Options.configured(deployments),
             accounting=Accounting.configured(),
             limits=Limits.configured(),
         ),

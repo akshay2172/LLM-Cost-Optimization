@@ -31,7 +31,10 @@ class Metadata:
                 headers["X-Request-ID"] = state["request_id"]
                 headers["Cache-Control"] = "no-store"
                 if chat:
-                    headers["X-Cache"] = "bypass"
+                    headers["X-Cache"] = state.get("cache", "bypass")
+                    if state.get("reviewable"):
+                        headers["X-Review"] = "eligible"
+                    headers["X-Route"] = state.get("route", "explicit")
             await send(message)
 
         try:
@@ -52,7 +55,8 @@ class Metadata:
                 }
                 record.update(
                     status=status,
-                    cache="bypass",
+                    cache=state.get("cache", "bypass"),
+                    route=state.get("route", "explicit"),
                     duration_ms=round(1000 * (time.monotonic() - state["started"]), 2),
                 )
                 log.info(json.dumps(record))

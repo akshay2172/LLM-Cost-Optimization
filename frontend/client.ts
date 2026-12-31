@@ -3,6 +3,8 @@ export type Session = {
   app: string;
   admin: boolean;
   ledger: boolean;
+  live_cache: boolean;
+  small_model: string | null;
   redis: boolean;
   accounting: boolean;
   limits: Record<string, number>;
@@ -18,6 +20,7 @@ export type Row = {
   alias: string;
   model: string;
   cache: string;
+  route: string;
   request_id: string;
   duration_ms: number;
   first_text_ms: number | null;
@@ -57,6 +60,8 @@ export type Turn = {
   usage?: Usage;
   finish?: string;
   cache?: string;
+  reviewable?: boolean;
+  route?: string;
   error?: string;
   elapsed?: number;
 };
@@ -84,6 +89,8 @@ export async function complete(
     role: "assistant",
     content: "",
     id: r.headers.get("X-Request-ID") || "",
+    reviewable: r.headers.get("X-Review") === "eligible",
+    route: r.headers.get("X-Route") || "",
     cache: r.headers.get("X-Cache") || "",
   };
   let rendered = 0;

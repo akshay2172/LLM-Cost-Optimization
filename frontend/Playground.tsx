@@ -12,15 +12,11 @@ import {
   Table2,
   ChevronDown,
 } from "lucide-react";
-import { complete, type Client, type Turn } from "./client";
+import { api, complete, type Client, type Turn } from "./client";
 import { CopyText, Mark, ms, ErrorBox } from "./common";
 const Answer = lazy(() => import("./Answer"));
 const prompts = [
-  [
-    "Explain a concept",
-    "Explain semantic caching with a simple example.",
-    Database,
-  ],
+  ["Explain a concept", "What is semantic caching?", Database],
   [
     "Generate code",
     "Write a Python function to calculate cosine similarity. Include tests.",
@@ -32,6 +28,33 @@ const prompts = [
     Table2,
   ],
 ] as const;
+function Review({ client, turn }: { client: Client; turn: Turn }) {
+  const [status, set] = useState("");
+  async function approve() {
+    if (
+      !confirm(
+        "Approve this entire response for reuse with equivalent questions? Only approve correct, stable, non-sensitive answers.",
+      )
+    )
+      return;
+    set("Saving…");
+    try {
+      await api(client.key, "cache/" + turn.id, "POST", {
+        answer: turn.content,
+      });
+      set("Approved for reuse");
+    } catch (e) {
+      set((e as Error).message);
+    }
+  }
+  return status ? (
+    <span>{status}</span>
+  ) : (
+    <button title="Review within two minutes" onClick={approve}>
+      Approve for cache
+    </button>
+  );
+}
 export default function Playground({
   client,
   alias,
@@ -176,9 +199,13 @@ export default function Playground({
             <p>
               {alias === "demo"
                 ? "Demo returns a fixed reply without calling a provider."
-                : "Send a prompt to " +
-                  model.provider +
-                  " and inspect the response."}
+                : alias === "auto"
+                  ? client.info.live_cache
+                    ? "Review a reply, then start a new chat to test reuse."
+                    : "Automatic selection · Redis cache is not configured."
+                  : "Send a prompt to " +
+                    model.provider +
+                    " and inspect the response."}
             </p>
             <div className="prompts">
               {prompts.map(([name, text, Icon]) => (
@@ -237,9 +264,17 @@ export default function Playground({
                         {turn.usage
                           ? turn.usage.total_tokens + " tokens"
                           : "Usage unavailable"}{" "}
-                        · Cache {turn.cache} · {turn.finish}
+                        · Cache {turn.cache} ·{" "}
+                        {turn.route?.replaceAll("_", " ")} · {turn.finish}
                       </>
                     )}
+                    {turn.reviewable &&
+                      !turn.error &&
+                      turn.elapsed != null &&
+                      turn.finish === "stop" &&
+                      turn.content.length <= 16000 && (
+                        <Review key={turn.id} client={client} turn={turn} />
+                      )}
                     {turn.content && <CopyText text={turn.content} />}
                     {!busy && i === turns.length - 1 && (
                       <button
