@@ -1,0 +1,272 @@
+{
+  "schema": 1,
+  "mode": "models",
+  "corpus": "b2e9c436e8b5d8b81c00a43013d53430794dbb803410d6136bea459004cde132",
+  "spaces": [
+    {
+      "version": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41:mean:l2:raw-text:v1",
+      "dimensions": 384,
+      "tag": "7862b79db7e1443b43e35e8f",
+      "embedding_inputs": 216
+    },
+    {
+      "version": "sentence-transformers/paraphrase-MiniLM-L3-v2@4ca70771034acceecb2e72475f72050fcdde4ddc:mean:l2:raw-text:v1",
+      "dimensions": 384,
+      "tag": "1f2e2a2983104578e3e116f4",
+      "embedding_inputs": 216
+    }
+  ],
+  "records": 24,
+  "paired_queries": 192,
+  "early_switch_blocked": true,
+  "backfill": {
+    "scanned": 24,
+    "embedded": 24,
+    "written": 24,
+    "current": 0,
+    "withdrawn": 0,
+    "unavailable": 0,
+    "conflicts": 0
+  },
+  "repeat": {
+    "scanned": 24,
+    "embedded": 0,
+    "written": 0,
+    "current": 24,
+    "withdrawn": 0,
+    "unavailable": 0,
+    "conflicts": 0
+  },
+  "path": [
+    [
+      1,
+      "old"
+    ],
+    [
+      2,
+      "new"
+    ],
+    [
+      3,
+      "old"
+    ]
+  ],
+  "cutover": {
+    "in_flight": 24,
+    "correct": 24,
+    "restarted": 24
+  },
+  "rollback": {
+    "in_flight": 24,
+    "correct": 24,
+    "restarted": 24
+  },
+  "comparison": {
+    "diagnostic_threshold": 0.92,
+    "old": {
+      "development_non_exact": 84,
+      "tested_cutoffs": 145,
+      "selected_threshold": null,
+      "holdout_at_selected": null
+    },
+    "new": {
+      "development_non_exact": 84,
+      "tested_cutoffs": 145,
+      "selected_threshold": null,
+      "holdout_at_selected": null
+    },
+    "dev": {
+      "non_exact": 84,
+      "top_one_changed": 0,
+      "old": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 12,
+        "wrong": 31,
+        "accepted": 43,
+        "precision": 0.27906976744186046,
+        "recall": 0.3333333333333333,
+        "hit_fraction": 0.5119047619047619
+      },
+      "new": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 11,
+        "wrong": 25,
+        "accepted": 36,
+        "precision": 0.3055555555555556,
+        "recall": 0.3055555555555556,
+        "hit_fraction": 0.42857142857142855
+      },
+      "paired": {
+        "both_abstain": 41,
+        "same_answer": 36,
+        "old_only": 7,
+        "new_only": 0,
+        "different_answer": 0
+      },
+      "changed": [
+        {
+          "id": "oldest.4",
+          "change": "old_only",
+          "expected": null,
+          "old_choice": "oldest",
+          "new_choice": null,
+          "old_top_score": 0.93253,
+          "new_top_score": 0.87114
+        },
+        {
+          "id": "oldest.5",
+          "change": "old_only",
+          "expected": null,
+          "old_choice": "oldest",
+          "new_choice": null,
+          "old_top_score": 0.920145,
+          "new_top_score": 0.857138
+        },
+        {
+          "id": "transfer.6",
+          "change": "old_only",
+          "expected": null,
+          "old_choice": "transfer",
+          "new_choice": null,
+          "old_top_score": 0.925612,
+          "new_top_score": 0.896889
+        },
+        {
+          "id": "status-or.6",
+          "change": "old_only",
+          "expected": null,
+          "old_choice": "status-or",
+          "new_choice": null,
+          "old_top_score": 0.977259,
+          "new_top_score": 0.912599
+        },
+        {
+          "id": "sort.1",
+          "change": "old_only",
+          "expected": "sort",
+          "old_choice": "sort",
+          "new_choice": null,
+          "old_top_score": 0.925706,
+          "new_top_score": 0.868155
+        },
+        {
+          "id": "recurrence.7",
+          "change": "old_only",
+          "expected": null,
+          "old_choice": "recurrence",
+          "new_choice": null,
+          "old_top_score": 0.955055,
+          "new_top_score": 0.875784
+        },
+        {
+          "id": "search.4",
+          "change": "old_only",
+          "expected": null,
+          "old_choice": "search",
+          "new_choice": null,
+          "old_top_score": 0.954795,
+          "new_top_score": 0.900917
+        }
+      ]
+    },
+    "holdout": {
+      "non_exact": 84,
+      "top_one_changed": 0,
+      "old": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 12,
+        "wrong": 30,
+        "accepted": 42,
+        "precision": 0.2857142857142857,
+        "recall": 0.3333333333333333,
+        "hit_fraction": 0.5
+      },
+      "new": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 11,
+        "wrong": 26,
+        "accepted": 37,
+        "precision": 0.2972972972972973,
+        "recall": 0.3055555555555556,
+        "hit_fraction": 0.44047619047619047
+      },
+      "paired": {
+        "both_abstain": 41,
+        "same_answer": 36,
+        "old_only": 6,
+        "new_only": 1,
+        "different_answer": 0
+      },
+      "changed": [
+        {
+          "id": "download.1",
+          "change": "old_only",
+          "expected": "download",
+          "old_choice": "download",
+          "new_choice": null,
+          "old_top_score": 0.969746,
+          "new_top_score": 0.855056
+        },
+        {
+          "id": "mentor.6",
+          "change": "old_only",
+          "expected": null,
+          "old_choice": "mentor",
+          "new_choice": null,
+          "old_top_score": 0.92666,
+          "new_top_score": 0.91958
+        },
+        {
+          "id": "badges.6",
+          "change": "old_only",
+          "expected": null,
+          "old_choice": "badges",
+          "new_choice": null,
+          "old_top_score": 0.957732,
+          "new_top_score": 0.850619
+        },
+        {
+          "id": "badges.7",
+          "change": "old_only",
+          "expected": null,
+          "old_choice": "badges",
+          "new_choice": null,
+          "old_top_score": 0.935901,
+          "new_top_score": 0.913362
+        },
+        {
+          "id": "scores.6",
+          "change": "old_only",
+          "expected": null,
+          "old_choice": "scores",
+          "new_choice": null,
+          "old_top_score": 0.933124,
+          "new_top_score": 0.840532
+        },
+        {
+          "id": "room.5",
+          "change": "old_only",
+          "expected": null,
+          "old_choice": "room",
+          "new_choice": null,
+          "old_top_score": 0.963777,
+          "new_top_score": 0.918277
+        },
+        {
+          "id": "grid.4",
+          "change": "new_only",
+          "expected": null,
+          "old_choice": null,
+          "new_choice": "grid",
+          "old_top_score": 0.904653,
+          "new_top_score": 0.925478
+        }
+      ]
+    }
+  },
+  "semantic_serving": false
+}

@@ -1,0 +1,1099 @@
+[
+  {
+    "id": "transit",
+    "split": "dev",
+    "task": "lookup",
+    "question": "Which stop does line 8 serve? Return only the uppercase code.",
+    "expected": "LIME",
+    "format": "word",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "transit",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Line 7 serves PINE. Line 8 serves LIME. Line 9 serves PALM.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "campus",
+    "split": "dev",
+    "task": "lookup",
+    "question": "Which block contains the signal lab? Return only the uppercase code.",
+    "expected": "RED",
+    "format": "word",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "campus",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "The electrical lab is in block VIOLET. The signal lab is in block RED.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "sprints",
+    "split": "dev",
+    "task": "lookup",
+    "question": "What is the current sprint code in revision v2? Return only the uppercase code.",
+    "expected": "COPPER",
+    "format": "word",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "sprints",
+        "revision": "v1",
+        "chunk_id": "main",
+        "text": "The current sprint is IRON. The next sprint will be COPPER.",
+        "copies": 1,
+        "deduplicable": true
+      },
+      {
+        "source": "sprints",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "The current sprint is COPPER. The next sprint will be TIN.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "stages",
+    "split": "dev",
+    "task": "lookup",
+    "question": "Who led that stage? Return only the uppercase code.",
+    "expected": "NOEL",
+    "format": "word",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "stages",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "JUNO led the design stage. NOEL led testing. MIRA led the release.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": [
+      [
+        "user",
+        "I want to ask about testing."
+      ],
+      [
+        "assistant",
+        "Understood."
+      ]
+    ]
+  },
+  {
+    "id": "catalog",
+    "split": "dev",
+    "task": "lookup",
+    "question": "Which code belongs to entry 21? Return only the uppercase code.",
+    "expected": "ELM",
+    "format": "word",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "catalog",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Catalog entry 12 is CEDAR. Entry 21 is ELM.",
+        "copies": 1,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "weather",
+    "split": "dev",
+    "task": "lookup",
+    "question": "Which region had fog? Return only the uppercase code.",
+    "expected": "EAST",
+    "format": "word",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "weather",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "SOUTH had rain. EAST had fog. NORTH stayed dry.",
+        "copies": 2,
+        "deduplicable": false
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "warehouse",
+    "split": "holdout",
+    "task": "lookup",
+    "question": "What material is in bin G5? Return only the uppercase code.",
+    "expected": "WOOL",
+    "format": "word",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "warehouse",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Bin G4 holds SILK. Bin G5 holds WOOL. Bin H4 holds FLAX.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "gallery",
+    "split": "holdout",
+    "task": "lookup",
+    "question": "Which hall is temporary? Return only the uppercase code.",
+    "expected": "OCHRE",
+    "format": "word",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "gallery",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "The permanent hall is named AMBER. The temporary hall is named OCHRE.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "teams",
+    "split": "holdout",
+    "task": "lookup",
+    "question": "Who is the mapping team lead in revision v2? Return only the uppercase code.",
+    "expected": "LINA",
+    "format": "word",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "teams",
+        "revision": "v1",
+        "chunk_id": "main",
+        "text": "The lead of the mapping team is ZARA.",
+        "copies": 1,
+        "deduplicable": true
+      },
+      {
+        "source": "teams",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "The lead of the mapping team is LINA. The deputy is ZARA.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "boats",
+    "split": "holdout",
+    "task": "lookup",
+    "question": "What is its code? Return only the uppercase code.",
+    "expected": "MINT",
+    "format": "word",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "boats",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "The morning boat is SAGE. The evening boat is MINT.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": [
+      [
+        "user",
+        "I am asking about the evening boat."
+      ],
+      [
+        "assistant",
+        "I will use the evening schedule."
+      ]
+    ]
+  },
+  {
+    "id": "archive",
+    "split": "holdout",
+    "task": "lookup",
+    "question": "Which code is assigned to M12? Return only the uppercase code.",
+    "expected": "STONE",
+    "format": "word",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "archive",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Packet M12 is STONE. Packet M21 is GLASS.",
+        "copies": 1,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "library",
+    "split": "holdout",
+    "task": "lookup",
+    "question": "Which desk accepts returns? Return only the uppercase code.",
+    "expected": "EAST",
+    "format": "word",
+    "choices": [],
+    "opt_in": false,
+    "evidence": [
+      {
+        "source": "library",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "The west desk handles loans. The desk for returns is EAST.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "tickets",
+    "split": "dev",
+    "task": "classification",
+    "question": "Classify this report: My package never arrived. Reply with one label only: DELIVERY, DAMAGE, BILLING.",
+    "expected": "DELIVERY",
+    "format": "enum",
+    "choices": [
+      "DELIVERY",
+      "DAMAGE",
+      "BILLING"
+    ],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "tickets",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "A missing parcel is DELIVERY. A broken item is DAMAGE. A duplicate charge is BILLING.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "queues",
+    "split": "dev",
+    "task": "classification",
+    "question": "Classify a typo in the title with no service outage. Reply with one label only: HIGH, LOW.",
+    "expected": "LOW",
+    "format": "enum",
+    "choices": [
+      "HIGH",
+      "LOW"
+    ],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "queues",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Mark a service outage HIGH and a cosmetic problem LOW. Outages take priority.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "plans",
+    "split": "dev",
+    "task": "classification",
+    "question": "Which plan is the minimum for 10 projects? Reply with one label only: FREE, PLUS, PRO.",
+    "expected": "PLUS",
+    "format": "enum",
+    "choices": [
+      "FREE",
+      "PLUS",
+      "PRO"
+    ],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "plans",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "FREE includes up to 3 projects. PLUS includes 4 to 10. PRO includes 11 or more.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "mail",
+    "split": "dev",
+    "task": "classification",
+    "question": "Label mail sent by a student to a mentor. Reply with one label only: ADVICE, QUESTION.",
+    "expected": "QUESTION",
+    "format": "enum",
+    "choices": [
+      "ADVICE",
+      "QUESTION"
+    ],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "mail",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Mail from a mentor to a student is ADVICE. Mail from a student to a mentor is QUESTION.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "stock",
+    "split": "dev",
+    "task": "classification",
+    "question": "The item is available but has not been tested. Which label applies? Reply with one label only: READY, HOLD.",
+    "expected": "HOLD",
+    "format": "enum",
+    "choices": [
+      "READY",
+      "HOLD"
+    ],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "stock",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Mark an item READY if it is available and tested. Otherwise use HOLD.",
+        "copies": 1,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "tasks",
+    "split": "dev",
+    "task": "classification",
+    "question": "The task has two reviewers. What is its label? Reply with one label only: SOLO, TEAM.",
+    "expected": "TEAM",
+    "format": "enum",
+    "choices": [
+      "SOLO",
+      "TEAM"
+    ],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "tasks",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "A task with one reviewer is SOLO. A task with two or more is TEAM.",
+        "copies": 1,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "genres",
+    "split": "holdout",
+    "task": "classification",
+    "question": "Classify this title: Seven steps to set up a camera. Reply with one label only: REVIEW, EVENT, HOWTO.",
+    "expected": "HOWTO",
+    "format": "enum",
+    "choices": [
+      "REVIEW",
+      "EVENT",
+      "HOWTO"
+    ],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "genres",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Assign REVIEW to an opinion, EVENT to an announcement, and HOWTO to instructions.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "shipping",
+    "split": "holdout",
+    "task": "classification",
+    "question": "Which class applies to a parcel weighing exactly 5 kg? Reply with one label only: LIGHT, HEAVY.",
+    "expected": "HEAVY",
+    "format": "enum",
+    "choices": [
+      "LIGHT",
+      "HEAVY"
+    ],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "shipping",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Items weighing under 5 kg are LIGHT. Items weighing 5 kg or more are HEAVY.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "flags",
+    "split": "holdout",
+    "task": "classification",
+    "question": "Classify a record with a name but no address. Reply with one label only: COMPLETE, PARTIAL.",
+    "expected": "PARTIAL",
+    "format": "enum",
+    "choices": [
+      "COMPLETE",
+      "PARTIAL"
+    ],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "flags",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "A record is COMPLETE only when both a name and an address are present. Otherwise it is PARTIAL.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "races",
+    "split": "holdout",
+    "task": "classification",
+    "question": "The leader took 82 seconds. A second driver took 79. How does the second driver classify? Reply with one label only: FAST, SLOW.",
+    "expected": "FAST",
+    "format": "enum",
+    "choices": [
+      "FAST",
+      "SLOW"
+    ],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "races",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "A driver ahead of the leader on elapsed time is FAST. A slower driver is SLOW.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "sessions",
+    "split": "holdout",
+    "task": "classification",
+    "question": "Classify a session starting at 12:00 noon. Reply with one label only: AM, PM.",
+    "expected": "PM",
+    "format": "enum",
+    "choices": [
+      "AM",
+      "PM"
+    ],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "sessions",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Schedules before noon are AM. Schedules at noon or later are PM.",
+        "copies": 1,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "passes",
+    "split": "holdout",
+    "task": "classification",
+    "question": "Choose a label for someone without a badge who has an invitation. Reply with one label only: ENTRY, WAIT.",
+    "expected": "ENTRY",
+    "format": "enum",
+    "choices": [
+      "ENTRY",
+      "WAIT"
+    ],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "passes",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "A valid badge or an invitation grants ENTRY. Anyone with neither must WAIT.",
+        "copies": 1,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "notebooks",
+    "split": "dev",
+    "task": "reasoning",
+    "question": "How many notebooks are left? Return only an integer.",
+    "expected": "23",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "notebooks",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "The shop started with 25 notebooks. It sold 8 and received 6.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "buses",
+    "split": "dev",
+    "task": "reasoning",
+    "question": "How many seats are occupied? Return only an integer.",
+    "expected": "65",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "buses",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Each bus has 24 seats. Three buses leave with 7 empty seats in total.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "time",
+    "split": "dev",
+    "task": "reasoning",
+    "question": "How many minutes does the class last? Return only an integer.",
+    "expected": "50",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "time",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "A class runs from 09:15 until 10:05 on the same day.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "revision",
+    "split": "dev",
+    "task": "reasoning",
+    "question": "How many complete groups fit under the v2 limit? Return only an integer.",
+    "expected": "6",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "revision",
+        "revision": "v1",
+        "chunk_id": "main",
+        "text": "The limit was 24 units. Each group needed 3 units.",
+        "copies": 1,
+        "deduplicable": true
+      },
+      {
+        "source": "revision",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "The latest limit is 18 units. Each group needs 3 units.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "marbles",
+    "split": "dev",
+    "task": "reasoning",
+    "question": "How many marbles are not blue? Return only an integer.",
+    "expected": "11",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "marbles",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "A box contains 7 red, 5 blue and 4 yellow marbles.",
+        "copies": 1,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "log",
+    "split": "dev",
+    "task": "reasoning",
+    "question": "Each occurrence in the log is a separate award. What is the total number of points? Return only an integer.",
+    "expected": "6",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "log",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "A student earned 3 points.",
+        "copies": 2,
+        "deduplicable": false
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "oranges",
+    "split": "holdout",
+    "task": "reasoning",
+    "question": "How many unspoiled oranges are in the crate? Return only an integer.",
+    "expected": "43",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "oranges",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "A crate holds 6 bags. Each bag has 8 oranges. Five oranges are spoiled.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "elevator",
+    "split": "holdout",
+    "task": "reasoning",
+    "question": "Which floor does it end on? Return only an integer.",
+    "expected": "7",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "elevator",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "A lift starts on floor 3, moves up 8 floors and then down 4.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "conference",
+    "split": "holdout",
+    "task": "reasoning",
+    "question": "How many minutes are spent in instruction? Return only an integer.",
+    "expected": "105",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "conference",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "A workshop lasts 2 hours with a single 15 minute break included.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "stamps",
+    "split": "holdout",
+    "task": "reasoning",
+    "question": "How many are foreign according to v2? Return only an integer.",
+    "expected": "30",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "stamps",
+        "revision": "v1",
+        "chunk_id": "main",
+        "text": "The collection held 30 stamps. Exactly 12 were domestic.",
+        "copies": 1,
+        "deduplicable": true
+      },
+      {
+        "source": "stamps",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "The latest collection holds 42 stamps. Exactly 12 are domestic.",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "charging",
+    "split": "holdout",
+    "task": "reasoning",
+    "question": "How many trays are required to hold all devices? Return only an integer.",
+    "expected": "4",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "charging",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "An empty tray has space for 14 devices. There are 43 devices.",
+        "copies": 1,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "receipts",
+    "split": "holdout",
+    "task": "reasoning",
+    "question": "Each receipt is distinct. Sum the returned books across all receipts. Return only an integer.",
+    "expected": "8",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "receipts",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "A receipt records 4 returned books.",
+        "copies": 2,
+        "deduplicable": false
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "slices",
+    "split": "dev",
+    "task": "code",
+    "question": "What does this program print? Return only the printed integer.",
+    "expected": "5",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "slices",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Python 3 program\na = [3, 9, 5, 2]\nprint(a[-2])",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "loops",
+    "split": "dev",
+    "task": "code",
+    "question": "What does this program print? Return only the printed integer.",
+    "expected": "9",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "loops",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Python 3 program\ns = 0\nfor i in range(1, 6, 2):\n    s += i\nprint(s)",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "mapping",
+    "split": "dev",
+    "task": "code",
+    "question": "What does this program print? Return only the printed integer.",
+    "expected": "7",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "mapping",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Python 3 program\nd = {'x': 4, 'y': 10}\nprint(d.get('z', 3) + d['x'])",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "count",
+    "split": "dev",
+    "task": "code",
+    "question": "What does this program print? Return only the printed integer.",
+    "expected": "2",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "count",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Python 3 program\nprint('banana'.count('an'))",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "modulo",
+    "split": "dev",
+    "task": "code",
+    "question": "What does this program print? Return only the printed integer.",
+    "expected": "5",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "modulo",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Python 3 program\nprint(29 % 6)",
+        "copies": 1,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "filter",
+    "split": "dev",
+    "task": "code",
+    "question": "What does this program print? Return only the printed integer.",
+    "expected": "6",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "filter",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Python 3 program\nprint(sum(x for x in [2, 3, 4, 5] if x % 2 == 0))",
+        "copies": 1,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "alias",
+    "split": "holdout",
+    "task": "code",
+    "question": "What does this program print? Return only the printed integer.",
+    "expected": "3",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "alias",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Python 3 program\na = [2, 4]\nb = a\nb.append(6)\nprint(len(a))",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "split",
+    "split": "holdout",
+    "task": "code",
+    "question": "What does this program print? Return only the printed integer.",
+    "expected": "3",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "split",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Python 3 program\nprint(len('red,blue,green'.split(',')))",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "set",
+    "split": "holdout",
+    "task": "code",
+    "question": "What does this program print? Return only the printed integer.",
+    "expected": "12",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "set",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Python 3 program\nvalues = [2, 2, 4, 4, 6]\nprint(sum(set(values)))",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "division",
+    "split": "holdout",
+    "task": "code",
+    "question": "What does this program print? Return only the printed integer.",
+    "expected": "6",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "division",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Python 3 program\nprint((17 // 5) * 2)",
+        "copies": 2,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "zip",
+    "split": "holdout",
+    "task": "code",
+    "question": "What does this program print? Return only the printed integer.",
+    "expected": "33",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "zip",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Python 3 program\na = [1, 2, 3]\nb = [10, 20]\nprint(sum(x + y for x, y in zip(a, b)))",
+        "copies": 1,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  },
+  {
+    "id": "flagsum",
+    "split": "holdout",
+    "task": "code",
+    "question": "What does this program print? Return only the printed integer.",
+    "expected": "3",
+    "format": "integer",
+    "choices": [],
+    "opt_in": true,
+    "evidence": [
+      {
+        "source": "flagsum",
+        "revision": "v2",
+        "chunk_id": "main",
+        "text": "Python 3 program\nprint(sum([True, False, True, True]))",
+        "copies": 1,
+        "deduplicable": true
+      }
+    ],
+    "history": []
+  }
+]

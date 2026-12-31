@@ -1,0 +1,23 @@
+{
+  "healthy": {
+    "worker_processes": 2,
+    "submitted": 100,
+    "completed": 100,
+    "distinct_receipts": 1,
+    "provider_starts": 1,
+    "takeovers": 0,
+    "lease_ms": 2000,
+    "terminated_workers": 0
+  },
+  "owner_death": {
+    "worker_processes": 2,
+    "submitted": 2,
+    "completed": 1,
+    "distinct_receipts": 1,
+    "provider_starts": 2,
+    "takeovers": 1,
+    "lease_ms": 800,
+    "terminated_workers": 1,
+    "recovery_ms": 809.17
+  }
+}

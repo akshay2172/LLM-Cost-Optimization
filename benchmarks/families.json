@@ -1,0 +1,698 @@
+[
+  {
+    "split": "dev",
+    "id": "audit-days",
+    "question": "How do I filter audit events older than 30 days?",
+    "answer": "Keep events whose age in days is strictly greater than 30.",
+    "paraphrases": [
+      "How can I filter audit events older than 30 days?",
+      "Which audit filter selects events more than thirty days old?",
+      "Show the condition for audit records whose age exceeds 30 days."
+    ],
+    "incompatible": [
+      {
+        "kind": "number",
+        "text": "How do I filter audit events older than 300 days?"
+      },
+      {
+        "kind": "unit",
+        "text": "How do I filter audit events older than 30 hours?"
+      },
+      {
+        "kind": "boundary",
+        "text": "How do I filter audit events at least 30 days old?"
+      },
+      {
+        "kind": "direction",
+        "text": "How do I filter audit events newer than 30 days?"
+      }
+    ]
+  },
+  {
+    "split": "dev",
+    "id": "verified",
+    "question": "Which profile filter selects users with a verified email?",
+    "answer": "Select profiles where email_verified is true.",
+    "paraphrases": [
+      "Which profile filter selects users with verified emails?",
+      "How can I filter user profiles for confirmed email addresses?",
+      "What condition returns only people who have completed email verification?"
+    ],
+    "incompatible": [
+      {
+        "kind": "negation",
+        "text": "Which profile filter selects users without a verified email?"
+      },
+      {
+        "kind": "entity",
+        "text": "Which profile filter selects users with a verified phone?"
+      },
+      {
+        "kind": "negation",
+        "text": "Which profile filter excludes users with a verified email?"
+      },
+      {
+        "kind": "extra",
+        "text": "Which profile filter selects users with both a verified email and a paid plan?"
+      }
+    ]
+  },
+  {
+    "split": "dev",
+    "id": "oldest",
+    "question": "How do I display only the oldest open ticket?",
+    "answer": "Filter for open tickets, sort by creation time ascending, then take the first record.",
+    "paraphrases": [
+      "How do I display just the oldest open ticket?",
+      "How can I get the earliest created ticket that is still open?",
+      "Of tickets still open, which sort and limit show the oldest one?"
+    ],
+    "incompatible": [
+      {
+        "kind": "quantity",
+        "text": "How do I display all open tickets, oldest first?"
+      },
+      {
+        "kind": "quantity",
+        "text": "How do I display the two oldest open tickets?"
+      },
+      {
+        "kind": "direction",
+        "text": "How do I display only the newest open ticket?"
+      },
+      {
+        "kind": "entity",
+        "text": "How do I display only the oldest closed ticket?"
+      }
+    ]
+  },
+  {
+    "split": "dev",
+    "id": "transfer",
+    "question": "Which filter shows parcel transfers from North to South?",
+    "answer": "Set source to North and destination to South.",
+    "paraphrases": [
+      "Which filter shows parcel transfers from North to South depots?",
+      "How can I select parcels sent southward from the North depot to the South depot?",
+      "What conditions match shipments leaving North and arriving at South?"
+    ],
+    "incompatible": [
+      {
+        "kind": "role",
+        "text": "Which filter shows parcel transfers from South to North?"
+      },
+      {
+        "kind": "entity",
+        "text": "Which filter shows parcel transfers from North to West?"
+      },
+      {
+        "kind": "extra",
+        "text": "Which filter shows priority parcel transfers from North to South?"
+      },
+      {
+        "kind": "negation",
+        "text": "Which filter excludes parcel transfers from North to South?"
+      }
+    ]
+  },
+  {
+    "split": "dev",
+    "id": "status-or",
+    "question": "What filter selects tasks that are urgent or overdue, including both?",
+    "answer": "Use urgent OR overdue. A task with both flags also matches.",
+    "paraphrases": [
+      "Which filter selects urgent or overdue tasks, including both?",
+      "What task filter requires at least one of the urgent and overdue flags?",
+      "How do I include tasks with either or both flags, urgent and overdue?"
+    ],
+    "incompatible": [
+      {
+        "kind": "logic",
+        "text": "What filter selects tasks that are urgent and overdue?"
+      },
+      {
+        "kind": "logic",
+        "text": "What filter selects tasks that are urgent or overdue, excluding both?"
+      },
+      {
+        "kind": "negation",
+        "text": "What filter selects tasks that are neither urgent nor overdue?"
+      },
+      {
+        "kind": "extra",
+        "text": "What filter selects assigned tasks that are urgent or overdue, including both?"
+      }
+    ]
+  },
+  {
+    "split": "dev",
+    "id": "report-zip",
+    "question": "Which export format bundles all charts into one ZIP file?",
+    "answer": "Use Export charts, choose All charts and select Single ZIP.",
+    "paraphrases": [
+      "Which export format bundles all charts into one ZIP archive?",
+      "How do I export every chart in a single zipped file?",
+      "How can all the charts be downloaded together as one ZIP?"
+    ],
+    "incompatible": [
+      {
+        "kind": "quantity",
+        "text": "Which export format bundles one selected chart into one ZIP file?"
+      },
+      {
+        "kind": "entity",
+        "text": "Which export format bundles all charts into one PDF file?"
+      },
+      {
+        "kind": "quantity",
+        "text": "Which export format puts every chart in its own ZIP file?"
+      },
+      {
+        "kind": "negation",
+        "text": "Which export format bundles all charts without a ZIP file?"
+      }
+    ]
+  },
+  {
+    "split": "dev",
+    "id": "sort",
+    "question": "How should invoice records be sorted by amount from high to low?",
+    "answer": "Sort by invoice amount in descending order.",
+    "paraphrases": [
+      "How should invoice records be sorted by amount, highest first?",
+      "Which sort puts the largest invoice amount first?",
+      "How can I order invoices by decreasing amount?"
+    ],
+    "incompatible": [
+      {
+        "kind": "direction",
+        "text": "How should invoice records be sorted by amount from low to high?"
+      },
+      {
+        "kind": "entity",
+        "text": "How should invoice records be sorted by tax from high to low?"
+      },
+      {
+        "kind": "extra",
+        "text": "How should invoice records be sorted by amount from high to low, breaking ties by date?"
+      },
+      {
+        "kind": "quantity",
+        "text": "How do I show just the highest invoice amount?"
+      }
+    ]
+  },
+  {
+    "split": "dev",
+    "id": "date",
+    "question": "Which filter selects orders placed before 1 May 2025 UTC?",
+    "answer": "Use a creation time strictly earlier than 2025-05-01 at 00:00 UTC.",
+    "paraphrases": [
+      "Which filter selects orders placed before May 1, 2025 UTC?",
+      "How do I limit orders to those created prior to 2025-05-01 UTC?",
+      "How do I select orders from before the start of May 2025 in UTC?"
+    ],
+    "incompatible": [
+      {
+        "kind": "direction",
+        "text": "Which filter selects orders placed after 1 May 2025 UTC?"
+      },
+      {
+        "kind": "date",
+        "text": "Which filter selects orders placed before 1 May 2026 UTC?"
+      },
+      {
+        "kind": "boundary",
+        "text": "Which filter selects orders placed on or before 1 May 2025 UTC?"
+      },
+      {
+        "kind": "unit",
+        "text": "Which filter selects orders placed before 1 May 2025 in India local time?"
+      }
+    ]
+  },
+  {
+    "split": "dev",
+    "id": "project-id",
+    "question": "Which condition shows issues in project A17?",
+    "answer": "Filter issues by project_id equal to A17.",
+    "paraphrases": [
+      "What condition shows issues in project A17?",
+      "How do I filter issues for the project with identifier A17?",
+      "Which project ID should I match to list A17 issues?"
+    ],
+    "incompatible": [
+      {
+        "kind": "identifier",
+        "text": "Which condition shows issues in project A71?"
+      },
+      {
+        "kind": "negation",
+        "text": "Which condition excludes issues in project A17?"
+      },
+      {
+        "kind": "extra",
+        "text": "Which condition shows unresolved issues in project A17?"
+      },
+      {
+        "kind": "quantity",
+        "text": "Which condition shows issues in projects A17 and A18?"
+      }
+    ]
+  },
+  {
+    "split": "dev",
+    "id": "recurrence",
+    "question": "Which setting repeats a summary every 60 minutes?",
+    "answer": "Choose the summary schedule with a one-hour interval.",
+    "paraphrases": [
+      "What setting repeats a summary every 60 minutes?",
+      "How do I schedule summaries every hour?",
+      "Which interval makes the summary recur once per hour?"
+    ],
+    "incompatible": [
+      {
+        "kind": "unit",
+        "text": "Which setting repeats a summary every 60 seconds?"
+      },
+      {
+        "kind": "number",
+        "text": "Which setting repeats a summary every 90 minutes?"
+      },
+      {
+        "kind": "quantity",
+        "text": "Which setting sends a summary only once in 60 minutes?"
+      },
+      {
+        "kind": "negation",
+        "text": "Which setting stops a summary from repeating every 60 minutes?"
+      }
+    ]
+  },
+  {
+    "split": "dev",
+    "id": "chart",
+    "question": "Which chart plots daily counts as vertical bars?",
+    "answer": "Use a column chart with day on the horizontal axis and count on the vertical axis.",
+    "paraphrases": [
+      "What chart plots daily counts as vertical bars?",
+      "Which graph type displays a vertical bar for each day's count?",
+      "How can I visualize counts per day with upright bars?"
+    ],
+    "incompatible": [
+      {
+        "kind": "direction",
+        "text": "Which chart plots daily counts as horizontal bars?"
+      },
+      {
+        "kind": "unit",
+        "text": "Which chart plots weekly counts as vertical bars?"
+      },
+      {
+        "kind": "entity",
+        "text": "Which chart plots daily averages as vertical bars?"
+      },
+      {
+        "kind": "extra",
+        "text": "Which chart plots daily counts as vertical bars split by source?"
+      }
+    ]
+  },
+  {
+    "split": "dev",
+    "id": "search",
+    "question": "What setting makes article title search case sensitive?",
+    "answer": "Choose Title as the search field and turn Match case on.",
+    "paraphrases": [
+      "Which setting makes article title search case sensitive?",
+      "How do I make uppercase and lowercase distinct when searching article titles?",
+      "How can I match the exact capitalization in article title searches?"
+    ],
+    "incompatible": [
+      {
+        "kind": "negation",
+        "text": "What setting makes article title search case insensitive?"
+      },
+      {
+        "kind": "entity",
+        "text": "What setting makes article body search case sensitive?"
+      },
+      {
+        "kind": "extra",
+        "text": "What setting makes article title search case sensitive and whole words only?"
+      },
+      {
+        "kind": "negation",
+        "text": "What setting prevents case sensitive article title search?"
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "id": "download",
+    "question": "Which condition finds downloads larger than 50 MB?",
+    "answer": "Select downloads with size strictly greater than 50 decimal megabytes.",
+    "paraphrases": [
+      "Which condition finds downloads larger than 50 megabytes?",
+      "How do I find downloads exceeding fifty MB?",
+      "What size filter matches downloads over 50 MB?"
+    ],
+    "incompatible": [
+      {
+        "kind": "unit",
+        "text": "Which condition finds downloads larger than 50 GB?"
+      },
+      {
+        "kind": "number",
+        "text": "Which condition finds downloads larger than 500 MB?"
+      },
+      {
+        "kind": "boundary",
+        "text": "Which condition finds downloads at least 50 MB in size?"
+      },
+      {
+        "kind": "direction",
+        "text": "Which condition finds downloads smaller than 50 MB?"
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "id": "delivery",
+    "question": "Which filter lists packages that have not been delivered?",
+    "answer": "Select packages where delivered is false.",
+    "paraphrases": [
+      "Which filter lists packages that have not yet been delivered?",
+      "How do I list undelivered packages?",
+      "Which condition picks only parcels still awaiting delivery?"
+    ],
+    "incompatible": [
+      {
+        "kind": "negation",
+        "text": "Which filter lists packages that have been delivered?"
+      },
+      {
+        "kind": "negation",
+        "text": "Which filter excludes packages that have not been delivered?"
+      },
+      {
+        "kind": "extra",
+        "text": "Which filter lists overdue packages that have not been delivered?"
+      },
+      {
+        "kind": "entity",
+        "text": "Which filter lists packages that have not been dispatched?"
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "id": "album",
+    "question": "How do I preview one selected photo in an album?",
+    "answer": "Select that photo, then choose Preview selection.",
+    "paraphrases": [
+      "How can I preview one selected photo in an album?",
+      "Which option previews just the selected album photo?",
+      "How can I view a preview of a single chosen picture in my album?"
+    ],
+    "incompatible": [
+      {
+        "kind": "quantity",
+        "text": "How do I preview all photos in an album?"
+      },
+      {
+        "kind": "quantity",
+        "text": "How do I preview the first ten photos in an album?"
+      },
+      {
+        "kind": "entity",
+        "text": "How do I download one selected photo in an album?"
+      },
+      {
+        "kind": "extra",
+        "text": "How do I preview one selected photo in an album with metadata visible?"
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "id": "mentor",
+    "question": "Which filter shows messages sent by a mentor to a student?",
+    "answer": "Choose sender role Mentor and recipient role Student.",
+    "paraphrases": [
+      "Which filter shows messages sent from a mentor to a student?",
+      "How do I see messages where a student receives a note from a mentor?",
+      "Which message filter matches mentors as senders and students as recipients?"
+    ],
+    "incompatible": [
+      {
+        "kind": "role",
+        "text": "Which filter shows messages sent by a student to a mentor?"
+      },
+      {
+        "kind": "entity",
+        "text": "Which filter shows messages sent by a mentor to a parent?"
+      },
+      {
+        "kind": "negation",
+        "text": "Which filter hides messages sent by a mentor to a student?"
+      },
+      {
+        "kind": "extra",
+        "text": "Which filter shows unread messages sent by a mentor to a student?"
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "id": "badges",
+    "question": "Which rule finds members with both gold and silver badges?",
+    "answer": "Require the gold badge AND the silver badge. Both must be present.",
+    "paraphrases": [
+      "What rule finds members with both gold and silver badges?",
+      "How can I require members to have a silver badge as well as a gold badge?",
+      "How do I list people who hold the two badges, gold and silver, together?"
+    ],
+    "incompatible": [
+      {
+        "kind": "logic",
+        "text": "Which rule finds members with either gold or silver badges?"
+      },
+      {
+        "kind": "logic",
+        "text": "Which rule finds members with exactly one of the gold and silver badges?"
+      },
+      {
+        "kind": "negation",
+        "text": "Which rule finds members with neither gold nor silver badges?"
+      },
+      {
+        "kind": "extra",
+        "text": "Which rule finds members with both gold and silver badges but no bronze badge?"
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "id": "language",
+    "question": "Where can I set the interface language to French?",
+    "answer": "In Preferences, open Interface language and select French.",
+    "paraphrases": [
+      "Where can I change the interface language to French?",
+      "How do I switch the app's menus to French?",
+      "Which preference displays the user interface in French?"
+    ],
+    "incompatible": [
+      {
+        "kind": "entity",
+        "text": "Where can I set the interface language to German?"
+      },
+      {
+        "kind": "entity",
+        "text": "Where can I set the subtitle language to French?"
+      },
+      {
+        "kind": "extra",
+        "text": "Where can I set the interface language to French for all team members?"
+      },
+      {
+        "kind": "negation",
+        "text": "Where can I stop the interface from being displayed in French?"
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "id": "scores",
+    "question": "What formula gives the arithmetic mean of all exam scores?",
+    "answer": "Sum all exam scores and divide by the number of scores.",
+    "paraphrases": [
+      "Which formula gives the arithmetic mean of all exam scores?",
+      "How can I compute the unweighted average across all exam marks?",
+      "How do I calculate the ordinary mean of the full set of exam scores?"
+    ],
+    "incompatible": [
+      {
+        "kind": "entity",
+        "text": "What formula gives the median of all exam scores?"
+      },
+      {
+        "kind": "extra",
+        "text": "What formula gives the arithmetic mean of exam scores after dropping the lowest?"
+      },
+      {
+        "kind": "quantity",
+        "text": "What formula gives the arithmetic mean of the top three exam scores?"
+      },
+      {
+        "kind": "entity",
+        "text": "What formula gives the weighted mean of all exam scores with unequal weights?"
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "id": "renewal",
+    "question": "Which condition finds memberships expiring on 15 June 2027 UTC?",
+    "answer": "Select expiration timestamps from 2027-06-15 00:00 UTC inclusive to 2027-06-16 00:00 UTC exclusive.",
+    "paraphrases": [
+      "Which condition finds memberships expiring on June 15, 2027 UTC?",
+      "How can I select memberships whose UTC expiry date is 2027-06-15?",
+      "What filters capture memberships expiring during 15 June 2027 in UTC?"
+    ],
+    "incompatible": [
+      {
+        "kind": "date",
+        "text": "Which condition finds memberships expiring on 16 June 2027 UTC?"
+      },
+      {
+        "kind": "date",
+        "text": "Which condition finds memberships expiring on 15 July 2027 UTC?"
+      },
+      {
+        "kind": "boundary",
+        "text": "Which condition finds memberships expiring before 15 June 2027 UTC?"
+      },
+      {
+        "kind": "boundary",
+        "text": "Which condition finds memberships expiring on or after 15 June 2027 UTC?"
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "id": "room",
+    "question": "How do I filter reservations by room B204?",
+    "answer": "Match the room field exactly to B204.",
+    "paraphrases": [
+      "How can I filter reservations by room B204?",
+      "Which filter returns bookings for room number B204?",
+      "What room code should I select to list B204 reservations?"
+    ],
+    "incompatible": [
+      {
+        "kind": "identifier",
+        "text": "How do I filter reservations by room B240?"
+      },
+      {
+        "kind": "identifier",
+        "text": "How do I filter reservations by room A204?"
+      },
+      {
+        "kind": "negation",
+        "text": "How do I filter out reservations for room B204?"
+      },
+      {
+        "kind": "extra",
+        "text": "How do I filter confirmed reservations by room B204?"
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "id": "duration",
+    "question": "Which option displays clips shorter than 120 seconds?",
+    "answer": "Set the duration filter to less than 120 seconds.",
+    "paraphrases": [
+      "What option displays clips shorter than 120 seconds?",
+      "How can I show clips under two minutes long?",
+      "How do I filter clips to durations strictly below 2 minutes?"
+    ],
+    "incompatible": [
+      {
+        "kind": "unit",
+        "text": "Which option displays clips shorter than 120 minutes?"
+      },
+      {
+        "kind": "number",
+        "text": "Which option displays clips shorter than 12 seconds?"
+      },
+      {
+        "kind": "boundary",
+        "text": "Which option displays clips lasting at most 120 seconds?"
+      },
+      {
+        "kind": "direction",
+        "text": "Which option displays clips longer than 120 seconds?"
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "id": "grid",
+    "question": "What layout puts three tiles in each row?",
+    "answer": "Set the grid to three columns.",
+    "paraphrases": [
+      "Which layout puts three tiles in each row?",
+      "How can I show 3 tiles side by side per row?",
+      "What grid setting gives me three tiles across?"
+    ],
+    "incompatible": [
+      {
+        "kind": "number",
+        "text": "What layout puts four tiles in each row?"
+      },
+      {
+        "kind": "direction",
+        "text": "What layout puts three tiles in each column?"
+      },
+      {
+        "kind": "quantity",
+        "text": "What layout puts one tile in each row?"
+      },
+      {
+        "kind": "extra",
+        "text": "What layout puts three tiles in each row on phones and six on desktops?"
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "id": "rain",
+    "question": "What filter shows cities where rainfall exceeded 5 mm yesterday?",
+    "answer": "Select yesterday’s observations with city rainfall strictly greater than 5 millimeters.",
+    "paraphrases": [
+      "Which filter shows cities where rainfall exceeded 5 mm yesterday?",
+      "How do I find cities that received more than five millimeters of rain yesterday?",
+      "What condition matches yesterday's rainfall above 5 mm by city?"
+    ],
+    "incompatible": [
+      {
+        "kind": "date",
+        "text": "What filter shows cities where rainfall exceeded 5 mm today?"
+      },
+      {
+        "kind": "unit",
+        "text": "What filter shows cities where rainfall exceeded 5 cm yesterday?"
+      },
+      {
+        "kind": "boundary",
+        "text": "What filter shows cities where rainfall was at least 5 mm yesterday?"
+      },
+      {
+        "kind": "number",
+        "text": "What filter shows cities where rainfall exceeded 15 mm yesterday?"
+      }
+    ]
+  }
+]

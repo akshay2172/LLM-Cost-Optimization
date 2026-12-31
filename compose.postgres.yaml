@@ -1,0 +1,19 @@
+# Local development only. Use the matching localhost DSN in README.md.
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: gateway
+      POSTGRES_USER: gateway_lab
+      POSTGRES_PASSWORD: local_demo
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - costs:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U gateway_lab -d gateway"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+volumes:
+  costs:

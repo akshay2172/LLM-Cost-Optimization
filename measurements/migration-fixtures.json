@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "mode": "fixtures",
+  "corpus": "b2e9c436e8b5d8b81c00a43013d53430794dbb803410d6136bea459004cde132",
+  "spaces": [
+    {
+      "version": "fixture-1:unit:v1",
+      "dimensions": 3,
+      "tag": "58ec7cc4368b963b3a59ae2c",
+      "embedding_inputs": 216
+    },
+    {
+      "version": "fixture-2:unit:v1",
+      "dimensions": 5,
+      "tag": "b648c117714229499d7bb636",
+      "embedding_inputs": 216
+    }
+  ],
+  "records": 24,
+  "paired_queries": 192,
+  "early_switch_blocked": true,
+  "backfill": {
+    "scanned": 24,
+    "embedded": 24,
+    "written": 24,
+    "current": 0,
+    "withdrawn": 0,
+    "unavailable": 0,
+    "conflicts": 0
+  },
+  "repeat": {
+    "scanned": 24,
+    "embedded": 0,
+    "written": 0,
+    "current": 24,
+    "withdrawn": 0,
+    "unavailable": 0,
+    "conflicts": 0
+  },
+  "path": [
+    [
+      1,
+      "old"
+    ],
+    [
+      2,
+      "new"
+    ],
+    [
+      3,
+      "old"
+    ]
+  ],
+  "cutover": {
+    "in_flight": 24,
+    "correct": 24,
+    "restarted": 24
+  },
+  "rollback": {
+    "in_flight": 24,
+    "correct": 24,
+    "restarted": 24
+  },
+  "comparison": null,
+  "semantic_serving": false
+}

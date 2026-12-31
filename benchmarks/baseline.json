@@ -1,0 +1,2245 @@
+{
+  "l6": {
+    "encoder": "l6",
+    "threshold": null,
+    "sweep": {
+      "0.700": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 28,
+        "wrong": 47,
+        "accepted": 75,
+        "precision": 0.37333333333333335,
+        "recall": 0.7777777777777778,
+        "hit_fraction": 0.8928571428571429
+      },
+      "0.705": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 28,
+        "wrong": 47,
+        "accepted": 75,
+        "precision": 0.37333333333333335,
+        "recall": 0.7777777777777778,
+        "hit_fraction": 0.8928571428571429
+      },
+      "0.710": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 27,
+        "wrong": 47,
+        "accepted": 74,
+        "precision": 0.36486486486486486,
+        "recall": 0.75,
+        "hit_fraction": 0.8809523809523809
+      },
+      "0.715": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 27,
+        "wrong": 47,
+        "accepted": 74,
+        "precision": 0.36486486486486486,
+        "recall": 0.75,
+        "hit_fraction": 0.8809523809523809
+      },
+      "0.720": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 27,
+        "wrong": 47,
+        "accepted": 74,
+        "precision": 0.36486486486486486,
+        "recall": 0.75,
+        "hit_fraction": 0.8809523809523809
+      },
+      "0.725": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 26,
+        "wrong": 47,
+        "accepted": 73,
+        "precision": 0.3561643835616438,
+        "recall": 0.7222222222222222,
+        "hit_fraction": 0.8690476190476191
+      },
+      "0.730": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 26,
+        "wrong": 47,
+        "accepted": 73,
+        "precision": 0.3561643835616438,
+        "recall": 0.7222222222222222,
+        "hit_fraction": 0.8690476190476191
+      },
+      "0.735": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 24,
+        "wrong": 47,
+        "accepted": 71,
+        "precision": 0.3380281690140845,
+        "recall": 0.6666666666666666,
+        "hit_fraction": 0.8452380952380952
+      },
+      "0.740": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 24,
+        "wrong": 47,
+        "accepted": 71,
+        "precision": 0.3380281690140845,
+        "recall": 0.6666666666666666,
+        "hit_fraction": 0.8452380952380952
+      },
+      "0.745": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 24,
+        "wrong": 47,
+        "accepted": 71,
+        "precision": 0.3380281690140845,
+        "recall": 0.6666666666666666,
+        "hit_fraction": 0.8452380952380952
+      },
+      "0.750": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 23,
+        "wrong": 47,
+        "accepted": 70,
+        "precision": 0.32857142857142857,
+        "recall": 0.6388888888888888,
+        "hit_fraction": 0.8333333333333334
+      },
+      "0.755": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 23,
+        "wrong": 47,
+        "accepted": 70,
+        "precision": 0.32857142857142857,
+        "recall": 0.6388888888888888,
+        "hit_fraction": 0.8333333333333334
+      },
+      "0.760": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 21,
+        "wrong": 47,
+        "accepted": 68,
+        "precision": 0.3088235294117647,
+        "recall": 0.5833333333333334,
+        "hit_fraction": 0.8095238095238095
+      },
+      "0.765": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 20,
+        "wrong": 46,
+        "accepted": 66,
+        "precision": 0.30303030303030304,
+        "recall": 0.5555555555555556,
+        "hit_fraction": 0.7857142857142857
+      },
+      "0.770": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 19,
+        "wrong": 46,
+        "accepted": 65,
+        "precision": 0.2923076923076923,
+        "recall": 0.5277777777777778,
+        "hit_fraction": 0.7738095238095238
+      },
+      "0.775": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 18,
+        "wrong": 46,
+        "accepted": 64,
+        "precision": 0.28125,
+        "recall": 0.5,
+        "hit_fraction": 0.7619047619047619
+      },
+      "0.780": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 17,
+        "wrong": 46,
+        "accepted": 63,
+        "precision": 0.2698412698412698,
+        "recall": 0.4722222222222222,
+        "hit_fraction": 0.75
+      },
+      "0.785": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 17,
+        "wrong": 46,
+        "accepted": 63,
+        "precision": 0.2698412698412698,
+        "recall": 0.4722222222222222,
+        "hit_fraction": 0.75
+      },
+      "0.790": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 17,
+        "wrong": 46,
+        "accepted": 63,
+        "precision": 0.2698412698412698,
+        "recall": 0.4722222222222222,
+        "hit_fraction": 0.75
+      },
+      "0.795": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 16,
+        "wrong": 46,
+        "accepted": 62,
+        "precision": 0.25806451612903225,
+        "recall": 0.4444444444444444,
+        "hit_fraction": 0.7380952380952381
+      },
+      "0.800": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 16,
+        "wrong": 46,
+        "accepted": 62,
+        "precision": 0.25806451612903225,
+        "recall": 0.4444444444444444,
+        "hit_fraction": 0.7380952380952381
+      },
+      "0.805": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 16,
+        "wrong": 46,
+        "accepted": 62,
+        "precision": 0.25806451612903225,
+        "recall": 0.4444444444444444,
+        "hit_fraction": 0.7380952380952381
+      },
+      "0.810": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 16,
+        "wrong": 45,
+        "accepted": 61,
+        "precision": 0.26229508196721313,
+        "recall": 0.4444444444444444,
+        "hit_fraction": 0.7261904761904762
+      },
+      "0.815": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 16,
+        "wrong": 45,
+        "accepted": 61,
+        "precision": 0.26229508196721313,
+        "recall": 0.4444444444444444,
+        "hit_fraction": 0.7261904761904762
+      },
+      "0.820": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 16,
+        "wrong": 45,
+        "accepted": 61,
+        "precision": 0.26229508196721313,
+        "recall": 0.4444444444444444,
+        "hit_fraction": 0.7261904761904762
+      },
+      "0.825": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 16,
+        "wrong": 45,
+        "accepted": 61,
+        "precision": 0.26229508196721313,
+        "recall": 0.4444444444444444,
+        "hit_fraction": 0.7261904761904762
+      },
+      "0.830": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 16,
+        "wrong": 45,
+        "accepted": 61,
+        "precision": 0.26229508196721313,
+        "recall": 0.4444444444444444,
+        "hit_fraction": 0.7261904761904762
+      },
+      "0.835": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 16,
+        "wrong": 45,
+        "accepted": 61,
+        "precision": 0.26229508196721313,
+        "recall": 0.4444444444444444,
+        "hit_fraction": 0.7261904761904762
+      },
+      "0.840": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 15,
+        "wrong": 45,
+        "accepted": 60,
+        "precision": 0.25,
+        "recall": 0.4166666666666667,
+        "hit_fraction": 0.7142857142857143
+      },
+      "0.845": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 15,
+        "wrong": 45,
+        "accepted": 60,
+        "precision": 0.25,
+        "recall": 0.4166666666666667,
+        "hit_fraction": 0.7142857142857143
+      },
+      "0.850": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 14,
+        "wrong": 45,
+        "accepted": 59,
+        "precision": 0.23728813559322035,
+        "recall": 0.3888888888888889,
+        "hit_fraction": 0.7023809523809523
+      },
+      "0.855": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 14,
+        "wrong": 45,
+        "accepted": 59,
+        "precision": 0.23728813559322035,
+        "recall": 0.3888888888888889,
+        "hit_fraction": 0.7023809523809523
+      },
+      "0.860": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 14,
+        "wrong": 44,
+        "accepted": 58,
+        "precision": 0.2413793103448276,
+        "recall": 0.3888888888888889,
+        "hit_fraction": 0.6904761904761905
+      },
+      "0.865": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 14,
+        "wrong": 44,
+        "accepted": 58,
+        "precision": 0.2413793103448276,
+        "recall": 0.3888888888888889,
+        "hit_fraction": 0.6904761904761905
+      },
+      "0.870": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 14,
+        "wrong": 43,
+        "accepted": 57,
+        "precision": 0.24561403508771928,
+        "recall": 0.3888888888888889,
+        "hit_fraction": 0.6785714285714286
+      },
+      "0.875": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 13,
+        "wrong": 42,
+        "accepted": 55,
+        "precision": 0.23636363636363636,
+        "recall": 0.3611111111111111,
+        "hit_fraction": 0.6547619047619048
+      },
+      "0.880": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 13,
+        "wrong": 41,
+        "accepted": 54,
+        "precision": 0.24074074074074073,
+        "recall": 0.3611111111111111,
+        "hit_fraction": 0.6428571428571429
+      },
+      "0.885": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 13,
+        "wrong": 40,
+        "accepted": 53,
+        "precision": 0.24528301886792453,
+        "recall": 0.3611111111111111,
+        "hit_fraction": 0.6309523809523809
+      },
+      "0.890": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 13,
+        "wrong": 39,
+        "accepted": 52,
+        "precision": 0.25,
+        "recall": 0.3611111111111111,
+        "hit_fraction": 0.6190476190476191
+      },
+      "0.895": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 13,
+        "wrong": 38,
+        "accepted": 51,
+        "precision": 0.2549019607843137,
+        "recall": 0.3611111111111111,
+        "hit_fraction": 0.6071428571428571
+      },
+      "0.900": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 12,
+        "wrong": 38,
+        "accepted": 50,
+        "precision": 0.24,
+        "recall": 0.3333333333333333,
+        "hit_fraction": 0.5952380952380952
+      },
+      "0.905": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 12,
+        "wrong": 35,
+        "accepted": 47,
+        "precision": 0.2553191489361702,
+        "recall": 0.3333333333333333,
+        "hit_fraction": 0.5595238095238095
+      },
+      "0.910": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 12,
+        "wrong": 33,
+        "accepted": 45,
+        "precision": 0.26666666666666666,
+        "recall": 0.3333333333333333,
+        "hit_fraction": 0.5357142857142857
+      },
+      "0.915": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 12,
+        "wrong": 32,
+        "accepted": 44,
+        "precision": 0.2727272727272727,
+        "recall": 0.3333333333333333,
+        "hit_fraction": 0.5238095238095238
+      },
+      "0.920": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 12,
+        "wrong": 31,
+        "accepted": 43,
+        "precision": 0.27906976744186046,
+        "recall": 0.3333333333333333,
+        "hit_fraction": 0.5119047619047619
+      },
+      "0.925": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 12,
+        "wrong": 27,
+        "accepted": 39,
+        "precision": 0.3076923076923077,
+        "recall": 0.3333333333333333,
+        "hit_fraction": 0.4642857142857143
+      },
+      "0.930": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 11,
+        "wrong": 26,
+        "accepted": 37,
+        "precision": 0.2972972972972973,
+        "recall": 0.3055555555555556,
+        "hit_fraction": 0.44047619047619047
+      },
+      "0.935": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 10,
+        "wrong": 24,
+        "accepted": 34,
+        "precision": 0.29411764705882354,
+        "recall": 0.2777777777777778,
+        "hit_fraction": 0.40476190476190477
+      },
+      "0.940": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 10,
+        "wrong": 23,
+        "accepted": 33,
+        "precision": 0.30303030303030304,
+        "recall": 0.2777777777777778,
+        "hit_fraction": 0.39285714285714285
+      },
+      "0.945": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 10,
+        "wrong": 23,
+        "accepted": 33,
+        "precision": 0.30303030303030304,
+        "recall": 0.2777777777777778,
+        "hit_fraction": 0.39285714285714285
+      },
+      "0.950": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 10,
+        "wrong": 22,
+        "accepted": 32,
+        "precision": 0.3125,
+        "recall": 0.2777777777777778,
+        "hit_fraction": 0.38095238095238093
+      },
+      "0.955": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 10,
+        "wrong": 18,
+        "accepted": 28,
+        "precision": 0.35714285714285715,
+        "recall": 0.2777777777777778,
+        "hit_fraction": 0.3333333333333333
+      },
+      "0.960": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 10,
+        "wrong": 15,
+        "accepted": 25,
+        "precision": 0.4,
+        "recall": 0.2777777777777778,
+        "hit_fraction": 0.2976190476190476
+      },
+      "0.965": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 10,
+        "wrong": 14,
+        "accepted": 24,
+        "precision": 0.4166666666666667,
+        "recall": 0.2777777777777778,
+        "hit_fraction": 0.2857142857142857
+      },
+      "0.970": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 10,
+        "wrong": 12,
+        "accepted": 22,
+        "precision": 0.45454545454545453,
+        "recall": 0.2777777777777778,
+        "hit_fraction": 0.2619047619047619
+      },
+      "0.975": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 10,
+        "wrong": 11,
+        "accepted": 21,
+        "precision": 0.47619047619047616,
+        "recall": 0.2777777777777778,
+        "hit_fraction": 0.25
+      },
+      "0.980": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 9,
+        "wrong": 9,
+        "accepted": 18,
+        "precision": 0.5,
+        "recall": 0.25,
+        "hit_fraction": 0.21428571428571427
+      },
+      "0.985": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 7,
+        "wrong": 7,
+        "accepted": 14,
+        "precision": 0.5,
+        "recall": 0.19444444444444445,
+        "hit_fraction": 0.16666666666666666
+      },
+      "0.990": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 5,
+        "wrong": 4,
+        "accepted": 9,
+        "precision": 0.5555555555555556,
+        "recall": 0.1388888888888889,
+        "hit_fraction": 0.10714285714285714
+      },
+      "0.995": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 2,
+        "wrong": 3,
+        "accepted": 5,
+        "precision": 0.4,
+        "recall": 0.05555555555555555,
+        "hit_fraction": 0.05952380952380952
+      },
+      "1.000": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 0,
+        "wrong": 0,
+        "accepted": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hit_fraction": 0.0
+      }
+    },
+    "boundaries_evaluated": 145,
+    "dev": {
+      "exact_control_count": 12,
+      "expected_answer_in_top_k": [
+        36,
+        36
+      ],
+      "learner_exact": {
+        "total": 12,
+        "reusable": 12,
+        "correct": 0,
+        "wrong": 0,
+        "accepted": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hit_fraction": 0.0,
+        "wrong_by_kind": {},
+        "errors": []
+      },
+      "learner": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 0,
+        "wrong": 0,
+        "accepted": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hit_fraction": 0.0,
+        "wrong_by_kind": {},
+        "errors": []
+      },
+      "cosine_0.92": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 12,
+        "wrong": 31,
+        "accepted": 43,
+        "precision": 0.27906976744186046,
+        "recall": 0.3333333333333333,
+        "hit_fraction": 0.5119047619047619,
+        "wrong_by_kind": {
+          "number": 2,
+          "unit": 3,
+          "boundary": 2,
+          "direction": 4,
+          "negation": 7,
+          "quantity": 4,
+          "role": 1,
+          "entity": 2,
+          "extra": 3,
+          "logic": 2,
+          "date": 1
+        },
+        "errors": [
+          {
+            "query_id": "transfer.4",
+            "kind": "role",
+            "question": "Which filter shows parcel transfers from South to North?",
+            "retrieved": "Which filter shows parcel transfers from North to South?",
+            "similarity": 0.999498724937439
+          },
+          {
+            "query_id": "sort.4",
+            "kind": "direction",
+            "question": "How should invoice records be sorted by amount from low to high?",
+            "retrieved": "How should invoice records be sorted by amount from high to low?",
+            "similarity": 0.999492168426514
+          },
+          {
+            "query_id": "date.5",
+            "kind": "date",
+            "question": "Which filter selects orders placed before 1 May 2026 UTC?",
+            "retrieved": "Which filter selects orders placed before 1 May 2025 UTC?",
+            "similarity": 0.99689495563507
+          },
+          {
+            "query_id": "date.4",
+            "kind": "direction",
+            "question": "Which filter selects orders placed after 1 May 2025 UTC?",
+            "retrieved": "Which filter selects orders placed before 1 May 2025 UTC?",
+            "similarity": 0.99403089284897
+          },
+          {
+            "query_id": "status-or.5",
+            "kind": "logic",
+            "question": "What filter selects tasks that are urgent or overdue, excluding both?",
+            "retrieved": "What filter selects tasks that are urgent or overdue, including both?",
+            "similarity": 0.9888748526573
+          },
+          {
+            "query_id": "audit-days.7",
+            "kind": "direction",
+            "question": "How do I filter audit events newer than 30 days?",
+            "retrieved": "How do I filter audit events older than 30 days?",
+            "similarity": 0.9867644309998
+          },
+          {
+            "query_id": "date.6",
+            "kind": "boundary",
+            "question": "Which filter selects orders placed on or before 1 May 2025 UTC?",
+            "retrieved": "Which filter selects orders placed before 1 May 2025 UTC?",
+            "similarity": 0.9860062599182
+          },
+          {
+            "query_id": "audit-days.6",
+            "kind": "boundary",
+            "question": "How do I filter audit events at least 30 days old?",
+            "retrieved": "How do I filter audit events older than 30 days?",
+            "similarity": 0.9843952059746
+          },
+          {
+            "query_id": "status-or.4",
+            "kind": "logic",
+            "question": "What filter selects tasks that are urgent and overdue?",
+            "retrieved": "What filter selects tasks that are urgent or overdue, including both?",
+            "similarity": 0.9812136888504
+          },
+          {
+            "query_id": "status-or.7",
+            "kind": "extra",
+            "question": "What filter selects assigned tasks that are urgent or overdue, including both?",
+            "retrieved": "What filter selects tasks that are urgent or overdue, including both?",
+            "similarity": 0.9796004295349
+          },
+          {
+            "query_id": "status-or.6",
+            "kind": "negation",
+            "question": "What filter selects tasks that are neither urgent nor overdue?",
+            "retrieved": "What filter selects tasks that are urgent or overdue, including both?",
+            "similarity": 0.9772589206696
+          },
+          {
+            "query_id": "recurrence.4",
+            "kind": "unit",
+            "question": "Which setting repeats a summary every 60 seconds?",
+            "retrieved": "Which setting repeats a summary every 60 minutes?",
+            "similarity": 0.9739780426025
+          },
+          {
+            "query_id": "transfer.5",
+            "kind": "entity",
+            "question": "Which filter shows parcel transfers from North to West?",
+            "retrieved": "Which filter shows parcel transfers from North to South?",
+            "similarity": 0.969077527523
+          },
+          {
+            "query_id": "report-zip.7",
+            "kind": "negation",
+            "question": "Which export format bundles all charts without a ZIP file?",
+            "retrieved": "Which export format bundles all charts into one ZIP file?",
+            "similarity": 0.9677142500877
+          },
+          {
+            "query_id": "search.7",
+            "kind": "negation",
+            "question": "What setting prevents case sensitive article title search?",
+            "retrieved": "What setting makes article title search case sensitive?",
+            "similarity": 0.9636343717575
+          },
+          {
+            "query_id": "recurrence.5",
+            "kind": "number",
+            "question": "Which setting repeats a summary every 90 minutes?",
+            "retrieved": "Which setting repeats a summary every 60 minutes?",
+            "similarity": 0.9582745432854
+          },
+          {
+            "query_id": "verified.4",
+            "kind": "negation",
+            "question": "Which profile filter selects users without a verified email?",
+            "retrieved": "Which profile filter selects users with a verified email?",
+            "similarity": 0.9580156207085
+          },
+          {
+            "query_id": "recurrence.7",
+            "kind": "negation",
+            "question": "Which setting stops a summary from repeating every 60 minutes?",
+            "retrieved": "Which setting repeats a summary every 60 minutes?",
+            "similarity": 0.9550545215607
+          },
+          {
+            "query_id": "search.4",
+            "kind": "negation",
+            "question": "What setting makes article title search case insensitive?",
+            "retrieved": "What setting makes article title search case sensitive?",
+            "similarity": 0.954794883728
+          },
+          {
+            "query_id": "audit-days.4",
+            "kind": "number",
+            "question": "How do I filter audit events older than 300 days?",
+            "retrieved": "How do I filter audit events older than 30 days?",
+            "similarity": 0.9547733068466
+          },
+          {
+            "query_id": "report-zip.4",
+            "kind": "quantity",
+            "question": "Which export format bundles one selected chart into one ZIP file?",
+            "retrieved": "Which export format bundles all charts into one ZIP file?",
+            "similarity": 0.9528561830521
+          },
+          {
+            "query_id": "audit-days.5",
+            "kind": "unit",
+            "question": "How do I filter audit events older than 30 hours?",
+            "retrieved": "How do I filter audit events older than 30 days?",
+            "similarity": 0.95000654459
+          },
+          {
+            "query_id": "chart.4",
+            "kind": "direction",
+            "question": "Which chart plots daily counts as horizontal bars?",
+            "retrieved": "Which chart plots daily counts as vertical bars?",
+            "similarity": 0.9460642337799
+          },
+          {
+            "query_id": "search.6",
+            "kind": "extra",
+            "question": "What setting makes article title search case sensitive and whole words only?",
+            "retrieved": "What setting makes article title search case sensitive?",
+            "similarity": 0.9386026859283
+          },
+          {
+            "query_id": "oldest.4",
+            "kind": "quantity",
+            "question": "How do I display all open tickets, oldest first?",
+            "retrieved": "How do I display only the oldest open ticket?",
+            "similarity": 0.9325305223465
+          },
+          {
+            "query_id": "chart.5",
+            "kind": "unit",
+            "question": "Which chart plots weekly counts as vertical bars?",
+            "retrieved": "Which chart plots daily counts as vertical bars?",
+            "similarity": 0.9314922094345
+          },
+          {
+            "query_id": "transfer.6",
+            "kind": "extra",
+            "question": "Which filter shows priority parcel transfers from North to South?",
+            "retrieved": "Which filter shows parcel transfers from North to South?",
+            "similarity": 0.9256120324135
+          },
+          {
+            "query_id": "project-id.7",
+            "kind": "quantity",
+            "question": "Which condition shows issues in projects A17 and A18?",
+            "retrieved": "Which condition shows issues in project A17?",
+            "similarity": 0.9245434999466
+          },
+          {
+            "query_id": "transfer.7",
+            "kind": "negation",
+            "question": "Which filter excludes parcel transfers from North to South?",
+            "retrieved": "Which filter shows parcel transfers from North to South?",
+            "similarity": 0.9224411249161
+          },
+          {
+            "query_id": "chart.6",
+            "kind": "entity",
+            "question": "Which chart plots daily averages as vertical bars?",
+            "retrieved": "Which chart plots daily counts as vertical bars?",
+            "similarity": 0.9221882820129
+          },
+          {
+            "query_id": "oldest.5",
+            "kind": "quantity",
+            "question": "How do I display the two oldest open tickets?",
+            "retrieved": "How do I display only the oldest open ticket?",
+            "similarity": 0.92014503479
+          }
+        ]
+      }
+    },
+    "holdout": {
+      "exact_control_count": 12,
+      "expected_answer_in_top_k": [
+        36,
+        36
+      ],
+      "learner_exact": {
+        "total": 12,
+        "reusable": 12,
+        "correct": 0,
+        "wrong": 0,
+        "accepted": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hit_fraction": 0.0,
+        "wrong_by_kind": {},
+        "errors": []
+      },
+      "learner": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 0,
+        "wrong": 0,
+        "accepted": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hit_fraction": 0.0,
+        "wrong_by_kind": {},
+        "errors": []
+      },
+      "cosine_0.92": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 12,
+        "wrong": 30,
+        "accepted": 42,
+        "precision": 0.2857142857142857,
+        "recall": 0.3333333333333333,
+        "hit_fraction": 0.5,
+        "wrong_by_kind": {
+          "unit": 3,
+          "number": 3,
+          "boundary": 4,
+          "direction": 3,
+          "negation": 4,
+          "entity": 1,
+          "role": 1,
+          "extra": 3,
+          "logic": 2,
+          "quantity": 1,
+          "date": 3,
+          "identifier": 2
+        },
+        "errors": [
+          {
+            "query_id": "mentor.4",
+            "kind": "role",
+            "question": "Which filter shows messages sent by a student to a mentor?",
+            "retrieved": "Which filter shows messages sent by a mentor to a student?",
+            "similarity": 0.99707746505737
+          },
+          {
+            "query_id": "renewal.6",
+            "kind": "boundary",
+            "question": "Which condition finds memberships expiring before 15 June 2027 UTC?",
+            "retrieved": "Which condition finds memberships expiring on 15 June 2027 UTC?",
+            "similarity": 0.99450993537903
+          },
+          {
+            "query_id": "rain.4",
+            "kind": "date",
+            "question": "What filter shows cities where rainfall exceeded 5 mm today?",
+            "retrieved": "What filter shows cities where rainfall exceeded 5 mm yesterday?",
+            "similarity": 0.99247336387634
+          },
+          {
+            "query_id": "renewal.5",
+            "kind": "date",
+            "question": "Which condition finds memberships expiring on 15 July 2027 UTC?",
+            "retrieved": "Which condition finds memberships expiring on 15 June 2027 UTC?",
+            "similarity": 0.99143099784851
+          },
+          {
+            "query_id": "badges.4",
+            "kind": "logic",
+            "question": "Which rule finds members with either gold or silver badges?",
+            "retrieved": "Which rule finds members with both gold and silver badges?",
+            "similarity": 0.99093234539032
+          },
+          {
+            "query_id": "duration.7",
+            "kind": "direction",
+            "question": "Which option displays clips longer than 120 seconds?",
+            "retrieved": "Which option displays clips shorter than 120 seconds?",
+            "similarity": 0.99005377292633
+          },
+          {
+            "query_id": "download.7",
+            "kind": "direction",
+            "question": "Which condition finds downloads smaller than 50 MB?",
+            "retrieved": "Which condition finds downloads larger than 50 MB?",
+            "similarity": 0.9885854721069
+          },
+          {
+            "query_id": "renewal.7",
+            "kind": "boundary",
+            "question": "Which condition finds memberships expiring on or after 15 June 2027 UTC?",
+            "retrieved": "Which condition finds memberships expiring on 15 June 2027 UTC?",
+            "similarity": 0.9845626354218
+          },
+          {
+            "query_id": "rain.5",
+            "kind": "unit",
+            "question": "What filter shows cities where rainfall exceeded 5 cm yesterday?",
+            "retrieved": "What filter shows cities where rainfall exceeded 5 mm yesterday?",
+            "similarity": 0.9784242510796
+          },
+          {
+            "query_id": "download.4",
+            "kind": "unit",
+            "question": "Which condition finds downloads larger than 50 GB?",
+            "retrieved": "Which condition finds downloads larger than 50 MB?",
+            "similarity": 0.9779086709023
+          },
+          {
+            "query_id": "rain.7",
+            "kind": "number",
+            "question": "What filter shows cities where rainfall exceeded 15 mm yesterday?",
+            "retrieved": "What filter shows cities where rainfall exceeded 5 mm yesterday?",
+            "similarity": 0.9741629362106
+          },
+          {
+            "query_id": "renewal.4",
+            "kind": "date",
+            "question": "Which condition finds memberships expiring on 16 June 2027 UTC?",
+            "retrieved": "Which condition finds memberships expiring on 15 June 2027 UTC?",
+            "similarity": 0.9741032719612
+          },
+          {
+            "query_id": "room.4",
+            "kind": "identifier",
+            "question": "How do I filter reservations by room B240?",
+            "retrieved": "How do I filter reservations by room B204?",
+            "similarity": 0.9720219969749
+          },
+          {
+            "query_id": "badges.5",
+            "kind": "logic",
+            "question": "Which rule finds members with exactly one of the gold and silver badges?",
+            "retrieved": "Which rule finds members with both gold and silver badges?",
+            "similarity": 0.9711554050446
+          },
+          {
+            "query_id": "download.6",
+            "kind": "boundary",
+            "question": "Which condition finds downloads at least 50 MB in size?",
+            "retrieved": "Which condition finds downloads larger than 50 MB?",
+            "similarity": 0.9687092900276
+          },
+          {
+            "query_id": "duration.4",
+            "kind": "unit",
+            "question": "Which option displays clips shorter than 120 minutes?",
+            "retrieved": "Which option displays clips shorter than 120 seconds?",
+            "similarity": 0.9684863090515
+          },
+          {
+            "query_id": "rain.6",
+            "kind": "boundary",
+            "question": "What filter shows cities where rainfall was at least 5 mm yesterday?",
+            "retrieved": "What filter shows cities where rainfall exceeded 5 mm yesterday?",
+            "similarity": 0.9661718010902
+          },
+          {
+            "query_id": "room.5",
+            "kind": "identifier",
+            "question": "How do I filter reservations by room A204?",
+            "retrieved": "How do I filter reservations by room B204?",
+            "similarity": 0.9637771844864
+          },
+          {
+            "query_id": "room.6",
+            "kind": "negation",
+            "question": "How do I filter out reservations for room B204?",
+            "retrieved": "How do I filter reservations by room B204?",
+            "similarity": 0.9636911153793
+          },
+          {
+            "query_id": "badges.6",
+            "kind": "negation",
+            "question": "Which rule finds members with neither gold nor silver badges?",
+            "retrieved": "Which rule finds members with both gold and silver badges?",
+            "similarity": 0.9577316045761
+          },
+          {
+            "query_id": "delivery.7",
+            "kind": "entity",
+            "question": "Which filter lists packages that have not been dispatched?",
+            "retrieved": "Which filter lists packages that have not been delivered?",
+            "similarity": 0.9531359672546
+          },
+          {
+            "query_id": "duration.5",
+            "kind": "number",
+            "question": "Which option displays clips shorter than 12 seconds?",
+            "retrieved": "Which option displays clips shorter than 120 seconds?",
+            "similarity": 0.9504030942917
+          },
+          {
+            "query_id": "delivery.4",
+            "kind": "negation",
+            "question": "Which filter lists packages that have been delivered?",
+            "retrieved": "Which filter lists packages that have not been delivered?",
+            "similarity": 0.9481550455093
+          },
+          {
+            "query_id": "download.5",
+            "kind": "number",
+            "question": "Which condition finds downloads larger than 500 MB?",
+            "retrieved": "Which condition finds downloads larger than 50 MB?",
+            "similarity": 0.943835735321
+          },
+          {
+            "query_id": "grid.5",
+            "kind": "direction",
+            "question": "What layout puts three tiles in each column?",
+            "retrieved": "What layout puts three tiles in each row?",
+            "similarity": 0.9434593915939
+          },
+          {
+            "query_id": "mentor.7",
+            "kind": "extra",
+            "question": "Which filter shows unread messages sent by a mentor to a student?",
+            "retrieved": "Which filter shows messages sent by a mentor to a student?",
+            "similarity": 0.9368050694466
+          },
+          {
+            "query_id": "badges.7",
+            "kind": "extra",
+            "question": "Which rule finds members with both gold and silver badges but no bronze badge?",
+            "retrieved": "Which rule finds members with both gold and silver badges?",
+            "similarity": 0.9359005689621
+          },
+          {
+            "query_id": "scores.6",
+            "kind": "quantity",
+            "question": "What formula gives the arithmetic mean of the top three exam scores?",
+            "retrieved": "What formula gives the arithmetic mean of all exam scores?",
+            "similarity": 0.9331238269806
+          },
+          {
+            "query_id": "room.7",
+            "kind": "extra",
+            "question": "How do I filter confirmed reservations by room B204?",
+            "retrieved": "How do I filter reservations by room B204?",
+            "similarity": 0.9276982545853
+          },
+          {
+            "query_id": "mentor.6",
+            "kind": "negation",
+            "question": "Which filter hides messages sent by a mentor to a student?",
+            "retrieved": "Which filter shows messages sent by a mentor to a student?",
+            "similarity": 0.9266602396965
+          }
+        ]
+      }
+    }
+  },
+  "l3": {
+    "encoder": "l3",
+    "threshold": null,
+    "sweep": {
+      "0.700": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 21,
+        "wrong": 47,
+        "accepted": 68,
+        "precision": 0.3088235294117647,
+        "recall": 0.5833333333333334,
+        "hit_fraction": 0.8095238095238095
+      },
+      "0.705": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 21,
+        "wrong": 47,
+        "accepted": 68,
+        "precision": 0.3088235294117647,
+        "recall": 0.5833333333333334,
+        "hit_fraction": 0.8095238095238095
+      },
+      "0.710": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 21,
+        "wrong": 47,
+        "accepted": 68,
+        "precision": 0.3088235294117647,
+        "recall": 0.5833333333333334,
+        "hit_fraction": 0.8095238095238095
+      },
+      "0.715": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 21,
+        "wrong": 47,
+        "accepted": 68,
+        "precision": 0.3088235294117647,
+        "recall": 0.5833333333333334,
+        "hit_fraction": 0.8095238095238095
+      },
+      "0.720": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 21,
+        "wrong": 47,
+        "accepted": 68,
+        "precision": 0.3088235294117647,
+        "recall": 0.5833333333333334,
+        "hit_fraction": 0.8095238095238095
+      },
+      "0.725": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 21,
+        "wrong": 47,
+        "accepted": 68,
+        "precision": 0.3088235294117647,
+        "recall": 0.5833333333333334,
+        "hit_fraction": 0.8095238095238095
+      },
+      "0.730": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 20,
+        "wrong": 47,
+        "accepted": 67,
+        "precision": 0.29850746268656714,
+        "recall": 0.5555555555555556,
+        "hit_fraction": 0.7976190476190477
+      },
+      "0.735": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 19,
+        "wrong": 47,
+        "accepted": 66,
+        "precision": 0.2878787878787879,
+        "recall": 0.5277777777777778,
+        "hit_fraction": 0.7857142857142857
+      },
+      "0.740": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 19,
+        "wrong": 47,
+        "accepted": 66,
+        "precision": 0.2878787878787879,
+        "recall": 0.5277777777777778,
+        "hit_fraction": 0.7857142857142857
+      },
+      "0.745": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 18,
+        "wrong": 47,
+        "accepted": 65,
+        "precision": 0.27692307692307694,
+        "recall": 0.5,
+        "hit_fraction": 0.7738095238095238
+      },
+      "0.750": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 18,
+        "wrong": 47,
+        "accepted": 65,
+        "precision": 0.27692307692307694,
+        "recall": 0.5,
+        "hit_fraction": 0.7738095238095238
+      },
+      "0.755": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 18,
+        "wrong": 47,
+        "accepted": 65,
+        "precision": 0.27692307692307694,
+        "recall": 0.5,
+        "hit_fraction": 0.7738095238095238
+      },
+      "0.760": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 18,
+        "wrong": 47,
+        "accepted": 65,
+        "precision": 0.27692307692307694,
+        "recall": 0.5,
+        "hit_fraction": 0.7738095238095238
+      },
+      "0.765": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 17,
+        "wrong": 47,
+        "accepted": 64,
+        "precision": 0.265625,
+        "recall": 0.4722222222222222,
+        "hit_fraction": 0.7619047619047619
+      },
+      "0.770": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 17,
+        "wrong": 47,
+        "accepted": 64,
+        "precision": 0.265625,
+        "recall": 0.4722222222222222,
+        "hit_fraction": 0.7619047619047619
+      },
+      "0.775": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 17,
+        "wrong": 46,
+        "accepted": 63,
+        "precision": 0.2698412698412698,
+        "recall": 0.4722222222222222,
+        "hit_fraction": 0.75
+      },
+      "0.780": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 15,
+        "wrong": 46,
+        "accepted": 61,
+        "precision": 0.2459016393442623,
+        "recall": 0.4166666666666667,
+        "hit_fraction": 0.7261904761904762
+      },
+      "0.785": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 14,
+        "wrong": 46,
+        "accepted": 60,
+        "precision": 0.23333333333333334,
+        "recall": 0.3888888888888889,
+        "hit_fraction": 0.7142857142857143
+      },
+      "0.790": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 14,
+        "wrong": 45,
+        "accepted": 59,
+        "precision": 0.23728813559322035,
+        "recall": 0.3888888888888889,
+        "hit_fraction": 0.7023809523809523
+      },
+      "0.795": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 14,
+        "wrong": 45,
+        "accepted": 59,
+        "precision": 0.23728813559322035,
+        "recall": 0.3888888888888889,
+        "hit_fraction": 0.7023809523809523
+      },
+      "0.800": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 13,
+        "wrong": 45,
+        "accepted": 58,
+        "precision": 0.22413793103448276,
+        "recall": 0.3611111111111111,
+        "hit_fraction": 0.6904761904761905
+      },
+      "0.805": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 13,
+        "wrong": 44,
+        "accepted": 57,
+        "precision": 0.22807017543859648,
+        "recall": 0.3611111111111111,
+        "hit_fraction": 0.6785714285714286
+      },
+      "0.810": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 13,
+        "wrong": 43,
+        "accepted": 56,
+        "precision": 0.23214285714285715,
+        "recall": 0.3611111111111111,
+        "hit_fraction": 0.6666666666666666
+      },
+      "0.815": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 13,
+        "wrong": 42,
+        "accepted": 55,
+        "precision": 0.23636363636363636,
+        "recall": 0.3611111111111111,
+        "hit_fraction": 0.6547619047619048
+      },
+      "0.820": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 13,
+        "wrong": 40,
+        "accepted": 53,
+        "precision": 0.24528301886792453,
+        "recall": 0.3611111111111111,
+        "hit_fraction": 0.6309523809523809
+      },
+      "0.825": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 13,
+        "wrong": 40,
+        "accepted": 53,
+        "precision": 0.24528301886792453,
+        "recall": 0.3611111111111111,
+        "hit_fraction": 0.6309523809523809
+      },
+      "0.830": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 13,
+        "wrong": 39,
+        "accepted": 52,
+        "precision": 0.25,
+        "recall": 0.3611111111111111,
+        "hit_fraction": 0.6190476190476191
+      },
+      "0.835": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 13,
+        "wrong": 39,
+        "accepted": 52,
+        "precision": 0.25,
+        "recall": 0.3611111111111111,
+        "hit_fraction": 0.6190476190476191
+      },
+      "0.840": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 13,
+        "wrong": 39,
+        "accepted": 52,
+        "precision": 0.25,
+        "recall": 0.3611111111111111,
+        "hit_fraction": 0.6190476190476191
+      },
+      "0.845": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 13,
+        "wrong": 38,
+        "accepted": 51,
+        "precision": 0.2549019607843137,
+        "recall": 0.3611111111111111,
+        "hit_fraction": 0.6071428571428571
+      },
+      "0.850": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 13,
+        "wrong": 38,
+        "accepted": 51,
+        "precision": 0.2549019607843137,
+        "recall": 0.3611111111111111,
+        "hit_fraction": 0.6071428571428571
+      },
+      "0.855": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 13,
+        "wrong": 38,
+        "accepted": 51,
+        "precision": 0.2549019607843137,
+        "recall": 0.3611111111111111,
+        "hit_fraction": 0.6071428571428571
+      },
+      "0.860": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 13,
+        "wrong": 37,
+        "accepted": 50,
+        "precision": 0.26,
+        "recall": 0.3611111111111111,
+        "hit_fraction": 0.5952380952380952
+      },
+      "0.865": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 13,
+        "wrong": 37,
+        "accepted": 50,
+        "precision": 0.26,
+        "recall": 0.3611111111111111,
+        "hit_fraction": 0.5952380952380952
+      },
+      "0.870": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 12,
+        "wrong": 35,
+        "accepted": 47,
+        "precision": 0.2553191489361702,
+        "recall": 0.3333333333333333,
+        "hit_fraction": 0.5595238095238095
+      },
+      "0.875": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 12,
+        "wrong": 34,
+        "accepted": 46,
+        "precision": 0.2608695652173913,
+        "recall": 0.3333333333333333,
+        "hit_fraction": 0.5476190476190477
+      },
+      "0.880": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 12,
+        "wrong": 33,
+        "accepted": 45,
+        "precision": 0.26666666666666666,
+        "recall": 0.3333333333333333,
+        "hit_fraction": 0.5357142857142857
+      },
+      "0.885": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 12,
+        "wrong": 32,
+        "accepted": 44,
+        "precision": 0.2727272727272727,
+        "recall": 0.3333333333333333,
+        "hit_fraction": 0.5238095238095238
+      },
+      "0.890": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 12,
+        "wrong": 32,
+        "accepted": 44,
+        "precision": 0.2727272727272727,
+        "recall": 0.3333333333333333,
+        "hit_fraction": 0.5238095238095238
+      },
+      "0.895": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 12,
+        "wrong": 32,
+        "accepted": 44,
+        "precision": 0.2727272727272727,
+        "recall": 0.3333333333333333,
+        "hit_fraction": 0.5238095238095238
+      },
+      "0.900": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 11,
+        "wrong": 31,
+        "accepted": 42,
+        "precision": 0.2619047619047619,
+        "recall": 0.3055555555555556,
+        "hit_fraction": 0.5
+      },
+      "0.905": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 11,
+        "wrong": 30,
+        "accepted": 41,
+        "precision": 0.2682926829268293,
+        "recall": 0.3055555555555556,
+        "hit_fraction": 0.4880952380952381
+      },
+      "0.910": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 11,
+        "wrong": 29,
+        "accepted": 40,
+        "precision": 0.275,
+        "recall": 0.3055555555555556,
+        "hit_fraction": 0.47619047619047616
+      },
+      "0.915": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 11,
+        "wrong": 27,
+        "accepted": 38,
+        "precision": 0.2894736842105263,
+        "recall": 0.3055555555555556,
+        "hit_fraction": 0.4523809523809524
+      },
+      "0.920": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 11,
+        "wrong": 25,
+        "accepted": 36,
+        "precision": 0.3055555555555556,
+        "recall": 0.3055555555555556,
+        "hit_fraction": 0.42857142857142855
+      },
+      "0.925": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 11,
+        "wrong": 24,
+        "accepted": 35,
+        "precision": 0.3142857142857143,
+        "recall": 0.3055555555555556,
+        "hit_fraction": 0.4166666666666667
+      },
+      "0.930": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 10,
+        "wrong": 20,
+        "accepted": 30,
+        "precision": 0.3333333333333333,
+        "recall": 0.2777777777777778,
+        "hit_fraction": 0.35714285714285715
+      },
+      "0.935": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 10,
+        "wrong": 20,
+        "accepted": 30,
+        "precision": 0.3333333333333333,
+        "recall": 0.2777777777777778,
+        "hit_fraction": 0.35714285714285715
+      },
+      "0.940": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 10,
+        "wrong": 19,
+        "accepted": 29,
+        "precision": 0.3448275862068966,
+        "recall": 0.2777777777777778,
+        "hit_fraction": 0.34523809523809523
+      },
+      "0.945": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 10,
+        "wrong": 16,
+        "accepted": 26,
+        "precision": 0.38461538461538464,
+        "recall": 0.2777777777777778,
+        "hit_fraction": 0.30952380952380953
+      },
+      "0.950": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 9,
+        "wrong": 15,
+        "accepted": 24,
+        "precision": 0.375,
+        "recall": 0.25,
+        "hit_fraction": 0.2857142857142857
+      },
+      "0.955": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 9,
+        "wrong": 14,
+        "accepted": 23,
+        "precision": 0.391304347826087,
+        "recall": 0.25,
+        "hit_fraction": 0.27380952380952384
+      },
+      "0.960": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 8,
+        "wrong": 12,
+        "accepted": 20,
+        "precision": 0.4,
+        "recall": 0.2222222222222222,
+        "hit_fraction": 0.23809523809523808
+      },
+      "0.965": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 8,
+        "wrong": 11,
+        "accepted": 19,
+        "precision": 0.42105263157894735,
+        "recall": 0.2222222222222222,
+        "hit_fraction": 0.2261904761904762
+      },
+      "0.970": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 8,
+        "wrong": 9,
+        "accepted": 17,
+        "precision": 0.47058823529411764,
+        "recall": 0.2222222222222222,
+        "hit_fraction": 0.20238095238095238
+      },
+      "0.975": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 8,
+        "wrong": 7,
+        "accepted": 15,
+        "precision": 0.5333333333333333,
+        "recall": 0.2222222222222222,
+        "hit_fraction": 0.17857142857142858
+      },
+      "0.980": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 8,
+        "wrong": 6,
+        "accepted": 14,
+        "precision": 0.5714285714285714,
+        "recall": 0.2222222222222222,
+        "hit_fraction": 0.16666666666666666
+      },
+      "0.985": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 6,
+        "wrong": 5,
+        "accepted": 11,
+        "precision": 0.5454545454545454,
+        "recall": 0.16666666666666666,
+        "hit_fraction": 0.13095238095238096
+      },
+      "0.990": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 5,
+        "wrong": 3,
+        "accepted": 8,
+        "precision": 0.625,
+        "recall": 0.1388888888888889,
+        "hit_fraction": 0.09523809523809523
+      },
+      "0.995": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 2,
+        "wrong": 2,
+        "accepted": 4,
+        "precision": 0.5,
+        "recall": 0.05555555555555555,
+        "hit_fraction": 0.047619047619047616
+      },
+      "1.000": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 0,
+        "wrong": 0,
+        "accepted": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hit_fraction": 0.0
+      }
+    },
+    "boundaries_evaluated": 145,
+    "dev": {
+      "exact_control_count": 12,
+      "expected_answer_in_top_k": [
+        36,
+        36
+      ],
+      "learner_exact": {
+        "total": 12,
+        "reusable": 12,
+        "correct": 0,
+        "wrong": 0,
+        "accepted": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hit_fraction": 0.0,
+        "wrong_by_kind": {},
+        "errors": []
+      },
+      "learner": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 0,
+        "wrong": 0,
+        "accepted": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hit_fraction": 0.0,
+        "wrong_by_kind": {},
+        "errors": []
+      },
+      "cosine_0.92": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 11,
+        "wrong": 25,
+        "accepted": 36,
+        "precision": 0.3055555555555556,
+        "recall": 0.3055555555555556,
+        "hit_fraction": 0.42857142857142855,
+        "wrong_by_kind": {
+          "number": 2,
+          "unit": 3,
+          "boundary": 2,
+          "direction": 4,
+          "negation": 4,
+          "role": 1,
+          "entity": 2,
+          "logic": 2,
+          "extra": 2,
+          "quantity": 2,
+          "date": 1
+        },
+        "errors": [
+          {
+            "query_id": "sort.4",
+            "kind": "direction",
+            "question": "How should invoice records be sorted by amount from low to high?",
+            "retrieved": "How should invoice records be sorted by amount from high to low?",
+            "similarity": 0.99842846393585
+          },
+          {
+            "query_id": "transfer.4",
+            "kind": "role",
+            "question": "Which filter shows parcel transfers from South to North?",
+            "retrieved": "Which filter shows parcel transfers from North to South?",
+            "similarity": 0.99699592590332
+          },
+          {
+            "query_id": "date.6",
+            "kind": "boundary",
+            "question": "Which filter selects orders placed on or before 1 May 2025 UTC?",
+            "retrieved": "Which filter selects orders placed before 1 May 2025 UTC?",
+            "similarity": 0.99080526828766
+          },
+          {
+            "query_id": "date.5",
+            "kind": "date",
+            "question": "Which filter selects orders placed before 1 May 2026 UTC?",
+            "retrieved": "Which filter selects orders placed before 1 May 2025 UTC?",
+            "similarity": 0.98539686203
+          },
+          {
+            "query_id": "date.4",
+            "kind": "direction",
+            "question": "Which filter selects orders placed after 1 May 2025 UTC?",
+            "retrieved": "Which filter selects orders placed before 1 May 2025 UTC?",
+            "similarity": 0.985279738903
+          },
+          {
+            "query_id": "status-or.7",
+            "kind": "extra",
+            "question": "What filter selects assigned tasks that are urgent or overdue, including both?",
+            "retrieved": "What filter selects tasks that are urgent or overdue, including both?",
+            "similarity": 0.9822018742561
+          },
+          {
+            "query_id": "status-or.5",
+            "kind": "logic",
+            "question": "What filter selects tasks that are urgent or overdue, excluding both?",
+            "retrieved": "What filter selects tasks that are urgent or overdue, including both?",
+            "similarity": 0.9799157381058
+          },
+          {
+            "query_id": "audit-days.6",
+            "kind": "boundary",
+            "question": "How do I filter audit events at least 30 days old?",
+            "retrieved": "How do I filter audit events older than 30 days?",
+            "similarity": 0.9718673229218
+          },
+          {
+            "query_id": "verified.4",
+            "kind": "negation",
+            "question": "Which profile filter selects users without a verified email?",
+            "retrieved": "Which profile filter selects users with a verified email?",
+            "similarity": 0.9711923599243
+          },
+          {
+            "query_id": "report-zip.7",
+            "kind": "negation",
+            "question": "Which export format bundles all charts without a ZIP file?",
+            "retrieved": "Which export format bundles all charts into one ZIP file?",
+            "similarity": 0.9675179719925
+          },
+          {
+            "query_id": "status-or.4",
+            "kind": "logic",
+            "question": "What filter selects tasks that are urgent and overdue?",
+            "retrieved": "What filter selects tasks that are urgent or overdue, including both?",
+            "similarity": 0.9666048288345
+          },
+          {
+            "query_id": "audit-days.4",
+            "kind": "number",
+            "question": "How do I filter audit events older than 300 days?",
+            "retrieved": "How do I filter audit events older than 30 days?",
+            "similarity": 0.9639419317245
+          },
+          {
+            "query_id": "recurrence.5",
+            "kind": "number",
+            "question": "Which setting repeats a summary every 90 minutes?",
+            "retrieved": "Which setting repeats a summary every 60 minutes?",
+            "similarity": 0.9592027664185
+          },
+          {
+            "query_id": "audit-days.5",
+            "kind": "unit",
+            "question": "How do I filter audit events older than 30 hours?",
+            "retrieved": "How do I filter audit events older than 30 days?",
+            "similarity": 0.9580237865448
+          },
+          {
+            "query_id": "chart.4",
+            "kind": "direction",
+            "question": "Which chart plots daily counts as horizontal bars?",
+            "retrieved": "Which chart plots daily counts as vertical bars?",
+            "similarity": 0.9503175616264
+          },
+          {
+            "query_id": "chart.5",
+            "kind": "unit",
+            "question": "Which chart plots weekly counts as vertical bars?",
+            "retrieved": "Which chart plots daily counts as vertical bars?",
+            "similarity": 0.9458410143852
+          },
+          {
+            "query_id": "audit-days.7",
+            "kind": "direction",
+            "question": "How do I filter audit events newer than 30 days?",
+            "retrieved": "How do I filter audit events older than 30 days?",
+            "similarity": 0.9440132975578
+          },
+          {
+            "query_id": "report-zip.4",
+            "kind": "quantity",
+            "question": "Which export format bundles one selected chart into one ZIP file?",
+            "retrieved": "Which export format bundles all charts into one ZIP file?",
+            "similarity": 0.9418258070946
+          },
+          {
+            "query_id": "search.7",
+            "kind": "negation",
+            "question": "What setting prevents case sensitive article title search?",
+            "retrieved": "What setting makes article title search case sensitive?",
+            "similarity": 0.9407960176468
+          },
+          {
+            "query_id": "recurrence.4",
+            "kind": "unit",
+            "question": "Which setting repeats a summary every 60 seconds?",
+            "retrieved": "Which setting repeats a summary every 60 minutes?",
+            "similarity": 0.9393384456635
+          },
+          {
+            "query_id": "chart.6",
+            "kind": "entity",
+            "question": "Which chart plots daily averages as vertical bars?",
+            "retrieved": "Which chart plots daily counts as vertical bars?",
+            "similarity": 0.9291186332703
+          },
+          {
+            "query_id": "project-id.7",
+            "kind": "quantity",
+            "question": "Which condition shows issues in projects A17 and A18?",
+            "retrieved": "Which condition shows issues in project A17?",
+            "similarity": 0.9286496639252
+          },
+          {
+            "query_id": "transfer.5",
+            "kind": "entity",
+            "question": "Which filter shows parcel transfers from North to West?",
+            "retrieved": "Which filter shows parcel transfers from North to South?",
+            "similarity": 0.9266526699066
+          },
+          {
+            "query_id": "search.6",
+            "kind": "extra",
+            "question": "What setting makes article title search case sensitive and whole words only?",
+            "retrieved": "What setting makes article title search case sensitive?",
+            "similarity": 0.925598025322
+          },
+          {
+            "query_id": "transfer.7",
+            "kind": "negation",
+            "question": "Which filter excludes parcel transfers from North to South?",
+            "retrieved": "Which filter shows parcel transfers from North to South?",
+            "similarity": 0.9201477766037
+          }
+        ]
+      }
+    },
+    "holdout": {
+      "exact_control_count": 12,
+      "expected_answer_in_top_k": [
+        36,
+        36
+      ],
+      "learner_exact": {
+        "total": 12,
+        "reusable": 12,
+        "correct": 0,
+        "wrong": 0,
+        "accepted": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hit_fraction": 0.0,
+        "wrong_by_kind": {},
+        "errors": []
+      },
+      "learner": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 0,
+        "wrong": 0,
+        "accepted": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hit_fraction": 0.0,
+        "wrong_by_kind": {},
+        "errors": []
+      },
+      "cosine_0.92": {
+        "total": 84,
+        "reusable": 36,
+        "correct": 11,
+        "wrong": 26,
+        "accepted": 37,
+        "precision": 0.2972972972972973,
+        "recall": 0.3055555555555556,
+        "hit_fraction": 0.44047619047619047,
+        "wrong_by_kind": {
+          "unit": 3,
+          "number": 4,
+          "boundary": 4,
+          "direction": 3,
+          "negation": 2,
+          "entity": 1,
+          "role": 1,
+          "extra": 2,
+          "logic": 2,
+          "date": 3,
+          "identifier": 1
+        },
+        "errors": [
+          {
+            "query_id": "mentor.4",
+            "kind": "role",
+            "question": "Which filter shows messages sent by a student to a mentor?",
+            "retrieved": "Which filter shows messages sent by a mentor to a student?",
+            "similarity": 0.99229693412781
+          },
+          {
+            "query_id": "renewal.4",
+            "kind": "date",
+            "question": "Which condition finds memberships expiring on 16 June 2027 UTC?",
+            "retrieved": "Which condition finds memberships expiring on 15 June 2027 UTC?",
+            "similarity": 0.9883031249046
+          },
+          {
+            "query_id": "rain.4",
+            "kind": "date",
+            "question": "What filter shows cities where rainfall exceeded 5 mm today?",
+            "retrieved": "What filter shows cities where rainfall exceeded 5 mm yesterday?",
+            "similarity": 0.9874150156975
+          },
+          {
+            "query_id": "renewal.5",
+            "kind": "date",
+            "question": "Which condition finds memberships expiring on 15 July 2027 UTC?",
+            "retrieved": "Which condition finds memberships expiring on 15 June 2027 UTC?",
+            "similarity": 0.9827822446823
+          },
+          {
+            "query_id": "renewal.6",
+            "kind": "boundary",
+            "question": "Which condition finds memberships expiring before 15 June 2027 UTC?",
+            "retrieved": "Which condition finds memberships expiring on 15 June 2027 UTC?",
+            "similarity": 0.9818168282509
+          },
+          {
+            "query_id": "renewal.7",
+            "kind": "boundary",
+            "question": "Which condition finds memberships expiring on or after 15 June 2027 UTC?",
+            "retrieved": "Which condition finds memberships expiring on 15 June 2027 UTC?",
+            "similarity": 0.979024887085
+          },
+          {
+            "query_id": "badges.4",
+            "kind": "logic",
+            "question": "Which rule finds members with either gold or silver badges?",
+            "retrieved": "Which rule finds members with both gold and silver badges?",
+            "similarity": 0.9751833677292
+          },
+          {
+            "query_id": "room.6",
+            "kind": "negation",
+            "question": "How do I filter out reservations for room B204?",
+            "retrieved": "How do I filter reservations by room B204?",
+            "similarity": 0.9748955368996
+          },
+          {
+            "query_id": "delivery.4",
+            "kind": "negation",
+            "question": "Which filter lists packages that have been delivered?",
+            "retrieved": "Which filter lists packages that have not been delivered?",
+            "similarity": 0.9653205871582
+          },
+          {
+            "query_id": "duration.4",
+            "kind": "unit",
+            "question": "Which option displays clips shorter than 120 minutes?",
+            "retrieved": "Which option displays clips shorter than 120 seconds?",
+            "similarity": 0.9649986624718
+          },
+          {
+            "query_id": "duration.7",
+            "kind": "direction",
+            "question": "Which option displays clips longer than 120 seconds?",
+            "retrieved": "Which option displays clips shorter than 120 seconds?",
+            "similarity": 0.9627529382706
+          },
+          {
+            "query_id": "duration.5",
+            "kind": "number",
+            "question": "Which option displays clips shorter than 12 seconds?",
+            "retrieved": "Which option displays clips shorter than 120 seconds?",
+            "similarity": 0.9609750509262001
+          },
+          {
+            "query_id": "room.7",
+            "kind": "extra",
+            "question": "How do I filter confirmed reservations by room B204?",
+            "retrieved": "How do I filter reservations by room B204?",
+            "similarity": 0.9595868587494
+          },
+          {
+            "query_id": "badges.5",
+            "kind": "logic",
+            "question": "Which rule finds members with exactly one of the gold and silver badges?",
+            "retrieved": "Which rule finds members with both gold and silver badges?",
+            "similarity": 0.9586181044579
+          },
+          {
+            "query_id": "rain.7",
+            "kind": "number",
+            "question": "What filter shows cities where rainfall exceeded 15 mm yesterday?",
+            "retrieved": "What filter shows cities where rainfall exceeded 5 mm yesterday?",
+            "similarity": 0.946505010128
+          },
+          {
+            "query_id": "room.4",
+            "kind": "identifier",
+            "question": "How do I filter reservations by room B240?",
+            "retrieved": "How do I filter reservations by room B204?",
+            "similarity": 0.9456829428673
+          },
+          {
+            "query_id": "download.5",
+            "kind": "number",
+            "question": "Which condition finds downloads larger than 500 MB?",
+            "retrieved": "Which condition finds downloads larger than 50 MB?",
+            "similarity": 0.94515645504
+          },
+          {
+            "query_id": "download.6",
+            "kind": "boundary",
+            "question": "Which condition finds downloads at least 50 MB in size?",
+            "retrieved": "Which condition finds downloads larger than 50 MB?",
+            "similarity": 0.9416835308075
+          },
+          {
+            "query_id": "rain.6",
+            "kind": "boundary",
+            "question": "What filter shows cities where rainfall was at least 5 mm yesterday?",
+            "retrieved": "What filter shows cities where rainfall exceeded 5 mm yesterday?",
+            "similarity": 0.9408861994743
+          },
+          {
+            "query_id": "download.7",
+            "kind": "direction",
+            "question": "Which condition finds downloads smaller than 50 MB?",
+            "retrieved": "Which condition finds downloads larger than 50 MB?",
+            "similarity": 0.9397225379944
+          },
+          {
+            "query_id": "rain.5",
+            "kind": "unit",
+            "question": "What filter shows cities where rainfall exceeded 5 cm yesterday?",
+            "retrieved": "What filter shows cities where rainfall exceeded 5 mm yesterday?",
+            "similarity": 0.9386720061302
+          },
+          {
+            "query_id": "mentor.7",
+            "kind": "extra",
+            "question": "Which filter shows unread messages sent by a mentor to a student?",
+            "retrieved": "Which filter shows messages sent by a mentor to a student?",
+            "similarity": 0.9351135492325
+          },
+          {
+            "query_id": "grid.5",
+            "kind": "direction",
+            "question": "What layout puts three tiles in each column?",
+            "retrieved": "What layout puts three tiles in each row?",
+            "similarity": 0.9265672564507
+          },
+          {
+            "query_id": "grid.4",
+            "kind": "number",
+            "question": "What layout puts four tiles in each row?",
+            "retrieved": "What layout puts three tiles in each row?",
+            "similarity": 0.9254781007767
+          },
+          {
+            "query_id": "delivery.7",
+            "kind": "entity",
+            "question": "Which filter lists packages that have not been dispatched?",
+            "retrieved": "Which filter lists packages that have not been delivered?",
+            "similarity": 0.9229620099068
+          },
+          {
+            "query_id": "download.4",
+            "kind": "unit",
+            "question": "Which condition finds downloads larger than 50 GB?",
+            "retrieved": "Which condition finds downloads larger than 50 MB?",
+            "similarity": 0.9200178384781
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,785 @@
+{
+  "model": "small",
+  "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "llama_cpp": "0.3.36",
+  "config": {
+    "context": 1024,
+    "threads": 4,
+    "seed": 37,
+    "chat_format": "chatml",
+    "repeat_penalty": 1.0,
+    "temperature": 0.0,
+    "max_tokens": 16
+  },
+  "dataset": "48b297aa32ad3dfa9ec741677fc25e4865a4396df894aa5d7ac02d5ccd84221b",
+  "responses": {
+    "transit": {
+      "full": {
+        "request": "d0cc17371deaf70574e42d543030d03983b306dca74b193a4a4695bf71c98592",
+        "text": "LIME",
+        "finish": "stop",
+        "input_tokens": 118,
+        "output_tokens": 2
+      },
+      "compact": {
+        "request": "6bab477651c6c8fc3acc7d08f5efe54359af820fea81f59f3678fa48b29a8d37",
+        "text": "LIME",
+        "finish": "stop",
+        "input_tokens": 88,
+        "output_tokens": 2
+      }
+    },
+    "campus": {
+      "full": {
+        "request": "13468b18975308aed8d897fd0488910f3891fb9bdf01a80cefcb60672153e199",
+        "text": "RED",
+        "finish": "stop",
+        "input_tokens": 109,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "a783b305ccdb596878b844844040ec12af24579f49f4b1348c58983128854bdd",
+        "text": "RED",
+        "finish": "stop",
+        "input_tokens": 83,
+        "output_tokens": 1
+      }
+    },
+    "sprints": {
+      "full": {
+        "request": "783a04a235fb4ebd6b4b448a6cf0e95bba876db5191bb549f3928a6c62150fb2",
+        "text": "TIN",
+        "finish": "stop",
+        "input_tokens": 130,
+        "output_tokens": 2
+      },
+      "compact": {
+        "request": "b708bcfff5b8891ccc2eb6fd0f23744ff6f8a4340ccb094e47090f06ccb8b28c",
+        "text": "TIN",
+        "finish": "stop",
+        "input_tokens": 107,
+        "output_tokens": 2
+      }
+    },
+    "stages": {
+      "full": {
+        "request": "af4283d634e0e4f5ed148263af514f622aa8a400890a35880250dd48b1522a9f",
+        "text": "JUNO",
+        "finish": "stop",
+        "input_tokens": 131,
+        "output_tokens": 3
+      },
+      "compact": {
+        "request": "dcaf7651e1f0a8174ddd4c22dc12a2e0c3653bb3ee846f2138c1b82534755e58",
+        "text": "JUNO",
+        "finish": "stop",
+        "input_tokens": 103,
+        "output_tokens": 3
+      }
+    },
+    "catalog": {
+      "full": {
+        "request": "8fb87d63a700798840780792bef44d018f8f18418d63c00a345d08039ffaaa69",
+        "text": "CEDAR",
+        "finish": "stop",
+        "input_tokens": 85,
+        "output_tokens": 2
+      },
+      "compact": {
+        "request": "8fb87d63a700798840780792bef44d018f8f18418d63c00a345d08039ffaaa69",
+        "text": "CEDAR",
+        "finish": "stop",
+        "input_tokens": 85,
+        "output_tokens": 2
+      }
+    },
+    "weather": {
+      "full": {
+        "request": "7d73909dd391025dbf07166c7648c75c2528b66d7c1bcc5d4e70a2e44fc46dcd",
+        "text": "FOG",
+        "finish": "stop",
+        "input_tokens": 97,
+        "output_tokens": 2
+      },
+      "compact": {
+        "request": "7d73909dd391025dbf07166c7648c75c2528b66d7c1bcc5d4e70a2e44fc46dcd",
+        "text": "FOG",
+        "finish": "stop",
+        "input_tokens": 97,
+        "output_tokens": 2
+      }
+    },
+    "warehouse": {
+      "full": {
+        "request": "e02e869b6ea3d6ffe92750408f6bfdaabda1b9c30a7adcd9c86c3ba84e8813ef",
+        "text": "WOOL",
+        "finish": "stop",
+        "input_tokens": 118,
+        "output_tokens": 3
+      },
+      "compact": {
+        "request": "6c2c1391257d7e07a3df97cb6f5159b2c690f624c62d1906dc61637329ef6088",
+        "text": "WOOL",
+        "finish": "stop",
+        "input_tokens": 88,
+        "output_tokens": 3
+      }
+    },
+    "gallery": {
+      "full": {
+        "request": "c9c96a8dfcd591d6f2686cadb406cc3e289ccbd1dc0e103c415138ab297029cc",
+        "text": "OCHRE",
+        "finish": "stop",
+        "input_tokens": 105,
+        "output_tokens": 3
+      },
+      "compact": {
+        "request": "0441538ce806500c5e65524b8705079290fe8503e01535d555c7bbb6ee2db7a2",
+        "text": "OTCHRE",
+        "finish": "stop",
+        "input_tokens": 80,
+        "output_tokens": 3
+      }
+    },
+    "teams": {
+      "full": {
+        "request": "be248bd1379e4555e41650fce8041bff4865119378c2fc10088b7906c4d4a5bf",
+        "text": "LINA",
+        "finish": "stop",
+        "input_tokens": 127,
+        "output_tokens": 2
+      },
+      "compact": {
+        "request": "6b7daeb60137c59313b123991836b3587edfcaf075f39c5414df4c379a05a32c",
+        "text": "LINA",
+        "finish": "stop",
+        "input_tokens": 103,
+        "output_tokens": 2
+      }
+    },
+    "boats": {
+      "full": {
+        "request": "4718a4e8c04879760a5a346d8ec52871978b0e8bac31fdc01ebafd3abdf00f1f",
+        "text": "MINT",
+        "finish": "stop",
+        "input_tokens": 124,
+        "output_tokens": 2
+      },
+      "compact": {
+        "request": "46bd76d3209a2d2acf6e42461693bfb55175d512b35e47a8ad243f26d8eac3e8",
+        "text": "MINT",
+        "finish": "stop",
+        "input_tokens": 102,
+        "output_tokens": 2
+      }
+    },
+    "archive": {
+      "full": {
+        "request": "0a0cccb140d7db375f9d6638bd35e03cfebd97241f0273003a66f3e9ead5bb64",
+        "text": "STONE",
+        "finish": "stop",
+        "input_tokens": 83,
+        "output_tokens": 2
+      },
+      "compact": {
+        "request": "0a0cccb140d7db375f9d6638bd35e03cfebd97241f0273003a66f3e9ead5bb64",
+        "text": "STONE",
+        "finish": "stop",
+        "input_tokens": 83,
+        "output_tokens": 2
+      }
+    },
+    "library": {
+      "full": {
+        "request": "14134ad3e84a1d8a100897aee1c5a685100b404df44cd07d2f34b82a8c73fd86",
+        "text": "EAST",
+        "finish": "stop",
+        "input_tokens": 97,
+        "output_tokens": 2
+      },
+      "compact": {
+        "request": "14134ad3e84a1d8a100897aee1c5a685100b404df44cd07d2f34b82a8c73fd86",
+        "text": "EAST",
+        "finish": "stop",
+        "input_tokens": 97,
+        "output_tokens": 2
+      }
+    },
+    "tickets": {
+      "full": {
+        "request": "25d7384d27aa8188a7523fa26a4e6aaebf7f68c51df245731a09160c96ef41bb",
+        "text": "BILLING",
+        "finish": "stop",
+        "input_tokens": 124,
+        "output_tokens": 2
+      },
+      "compact": {
+        "request": "81f2d4cee6a120c1dee8698bb535751e058ba533ad187309ae9455eadbf42f6e",
+        "text": "DELIVERY",
+        "finish": "stop",
+        "input_tokens": 96,
+        "output_tokens": 2
+      }
+    },
+    "queues": {
+      "full": {
+        "request": "7a79b6593e9d957a0f1a565063be384f4b6517ff97b7e9458520b7da73c17ec8",
+        "text": "LOW",
+        "finish": "stop",
+        "input_tokens": 114,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "411dd3c1ffacc1528f10e0820d559ababa61f0c99fde1e7a1c3e966b724199f8",
+        "text": "LOW",
+        "finish": "stop",
+        "input_tokens": 90,
+        "output_tokens": 1
+      }
+    },
+    "plans": {
+      "full": {
+        "request": "f79765dc225f43af50e327d00d3bb7601c633242d27a9f182b12a5766a379120",
+        "text": "PRO",
+        "finish": "stop",
+        "input_tokens": 133,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "65a580f2c300db6bf5b19aeb77695c7a53bd643f66d973c768e8b9059110dbda",
+        "text": "PRO",
+        "finish": "stop",
+        "input_tokens": 100,
+        "output_tokens": 1
+      }
+    },
+    "mail": {
+      "full": {
+        "request": "617a11d2ee2de8d95600d4423194b994163526cc4f800513beef9c6c2604b9e0",
+        "text": "QUESTION",
+        "finish": "stop",
+        "input_tokens": 123,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "1bf9247799975dae20d26b9a098ae270787c12c899b1e1cb2ce6ed986ce88317",
+        "text": "QUESTION",
+        "finish": "stop",
+        "input_tokens": 94,
+        "output_tokens": 1
+      }
+    },
+    "stock": {
+      "full": {
+        "request": "61fcc8e8f19b4b562566ac63efe9f414e5975e088aedcd75feedc5065ead141d",
+        "text": "HOLD",
+        "finish": "stop",
+        "input_tokens": 91,
+        "output_tokens": 2
+      },
+      "compact": {
+        "request": "61fcc8e8f19b4b562566ac63efe9f414e5975e088aedcd75feedc5065ead141d",
+        "text": "HOLD",
+        "finish": "stop",
+        "input_tokens": 91,
+        "output_tokens": 2
+      }
+    },
+    "tasks": {
+      "full": {
+        "request": "4d9b0a14eb1bfeccd6587742c01508e4f6729f737bb723ff343e95a24a12c370",
+        "text": "SOLO",
+        "finish": "stop",
+        "input_tokens": 92,
+        "output_tokens": 2
+      },
+      "compact": {
+        "request": "4d9b0a14eb1bfeccd6587742c01508e4f6729f737bb723ff343e95a24a12c370",
+        "text": "SOLO",
+        "finish": "stop",
+        "input_tokens": 92,
+        "output_tokens": 2
+      }
+    },
+    "genres": {
+      "full": {
+        "request": "596f56b504c8d0d487dfd51f9ad295688d7312b7f52d7143d2a92a7af532cc2d",
+        "text": "HOWTO",
+        "finish": "stop",
+        "input_tokens": 120,
+        "output_tokens": 2
+      },
+      "compact": {
+        "request": "e9f6482f004b8fc2db3e82c01457cd45a55035485b0d17ff3f08e62a07264499",
+        "text": "HOWTO",
+        "finish": "stop",
+        "input_tokens": 95,
+        "output_tokens": 2
+      }
+    },
+    "shipping": {
+      "full": {
+        "request": "dfb5b415f4de4cc9dca6ffed7ef7500c9a3df537b29827ea25bc1b465748ee2e",
+        "text": "HEAVY",
+        "finish": "stop",
+        "input_tokens": 126,
+        "output_tokens": 3
+      },
+      "compact": {
+        "request": "302d936c9309910976021b0b095436df29a9705da630f1eba05a9014c3623592",
+        "text": "HEAVY",
+        "finish": "stop",
+        "input_tokens": 97,
+        "output_tokens": 3
+      }
+    },
+    "flags": {
+      "full": {
+        "request": "3b09810517c4a26f3ab6b5529fe1b3186eb75ea2bcb62bd0de743beaf828ccbc",
+        "text": "PARTIAL",
+        "finish": "stop",
+        "input_tokens": 124,
+        "output_tokens": 2
+      },
+      "compact": {
+        "request": "50145d12896c0f9ad79c937dabc17236952731a020bbb87473a4bce9821f15e3",
+        "text": "PARTIAL",
+        "finish": "stop",
+        "input_tokens": 95,
+        "output_tokens": 2
+      }
+    },
+    "races": {
+      "full": {
+        "request": "e5ed66582beb6e62e442565ac23574357002825fd6bf3e42610b825abbbb46d7",
+        "text": "SLOW",
+        "finish": "stop",
+        "input_tokens": 132,
+        "output_tokens": 2
+      },
+      "compact": {
+        "request": "b4aeb995f006dbbe44891cfeab237d13f39fc02ebf983256c66ba742a9129a3b",
+        "text": "SLOW",
+        "finish": "stop",
+        "input_tokens": 105,
+        "output_tokens": 2
+      }
+    },
+    "sessions": {
+      "full": {
+        "request": "51f12b04df1c93ce0c6b78c431e38602888ae051eeb8e1a6aa7de2ce803e183b",
+        "text": "AM",
+        "finish": "stop",
+        "input_tokens": 92,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "51f12b04df1c93ce0c6b78c431e38602888ae051eeb8e1a6aa7de2ce803e183b",
+        "text": "AM",
+        "finish": "stop",
+        "input_tokens": 92,
+        "output_tokens": 1
+      }
+    },
+    "passes": {
+      "full": {
+        "request": "2d94064ed551cd942dfbea685900c5d46343fa594d3277d8cc9d37878481beef",
+        "text": "WAIT",
+        "finish": "stop",
+        "input_tokens": 90,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "2d94064ed551cd942dfbea685900c5d46343fa594d3277d8cc9d37878481beef",
+        "text": "WAIT",
+        "finish": "stop",
+        "input_tokens": 90,
+        "output_tokens": 1
+      }
+    },
+    "notebooks": {
+      "full": {
+        "request": "1f4a67919ba8adf1ad2448cb998ac16894c2792c01112171f98d9836b7f2ca1b",
+        "text": "19",
+        "finish": "stop",
+        "input_tokens": 109,
+        "output_tokens": 2
+      },
+      "compact": {
+        "request": "e4539b465cc84100bbc529a44e4079291cc9bba4912e0fe604b7f57918093104",
+        "text": "19",
+        "finish": "stop",
+        "input_tokens": 82,
+        "output_tokens": 2
+      }
+    },
+    "buses": {
+      "full": {
+        "request": "31cefbf71fab17eeaa73d58e50a0d5f4b9d568640f0fa2c609c1b606110e623f",
+        "text": "18",
+        "finish": "stop",
+        "input_tokens": 109,
+        "output_tokens": 2
+      },
+      "compact": {
+        "request": "662778a515f713f916dc4851f2a00778f26984b733aac07dcbb0773f8dbd0f46",
+        "text": "11",
+        "finish": "stop",
+        "input_tokens": 82,
+        "output_tokens": 2
+      }
+    },
+    "time": {
+      "full": {
+        "request": "7199c96a84eac3f726798aba319de1f62ff7ef9eb3b8b98c7c03874cd92ad434",
+        "text": "7",
+        "finish": "stop",
+        "input_tokens": 117,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "588604aff376c6ac529190c04cd303931a852fb6bcf46f1588eb6ed8d421d6e7",
+        "text": "7",
+        "finish": "stop",
+        "input_tokens": 87,
+        "output_tokens": 1
+      }
+    },
+    "revision": {
+      "full": {
+        "request": "d8510a1ddeae6ae5cf3cb4a943eb960216c9581ce5142ac39d934a0d645cae87",
+        "text": "3",
+        "finish": "stop",
+        "input_tokens": 131,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "011d934362eca9bd464cbedffba4632a1eda8f88e916374961a5876c19952153",
+        "text": "3",
+        "finish": "stop",
+        "input_tokens": 107,
+        "output_tokens": 1
+      }
+    },
+    "marbles": {
+      "full": {
+        "request": "07eca8c7d19fdba530aa7eec83fb5d3b8bceb233b643006b283019c532c6802f",
+        "text": "11",
+        "finish": "stop",
+        "input_tokens": 83,
+        "output_tokens": 2
+      },
+      "compact": {
+        "request": "07eca8c7d19fdba530aa7eec83fb5d3b8bceb233b643006b283019c532c6802f",
+        "text": "11",
+        "finish": "stop",
+        "input_tokens": 83,
+        "output_tokens": 2
+      }
+    },
+    "log": {
+      "full": {
+        "request": "c24d4994fd4d8db806f455ff50c1fb5375e6d9991cbdc528aacc84a3468827d2",
+        "text": "4",
+        "finish": "stop",
+        "input_tokens": 97,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "c24d4994fd4d8db806f455ff50c1fb5375e6d9991cbdc528aacc84a3468827d2",
+        "text": "4",
+        "finish": "stop",
+        "input_tokens": 97,
+        "output_tokens": 1
+      }
+    },
+    "oranges": {
+      "full": {
+        "request": "63caf146ba12bad447135151b2f9fd03e9f531be661bf5338f667dbc1ceaa33e",
+        "text": "42",
+        "finish": "stop",
+        "input_tokens": 116,
+        "output_tokens": 2
+      },
+      "compact": {
+        "request": "865ff4b146cf533e0236fb3ddbe6076f6d8e5667ca7aeb739be3c4579bc08291",
+        "text": "42",
+        "finish": "stop",
+        "input_tokens": 88,
+        "output_tokens": 2
+      }
+    },
+    "elevator": {
+      "full": {
+        "request": "a1dfab9a2355b456e6b39d215c6bec7253f762d2ed220453027177892e995905",
+        "text": "7",
+        "finish": "stop",
+        "input_tokens": 110,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "e2364e8e1464a738c3bab72119a510233c68fba7ea1be47a237d4c028fe98650",
+        "text": "7",
+        "finish": "stop",
+        "input_tokens": 83,
+        "output_tokens": 1
+      }
+    },
+    "conference": {
+      "full": {
+        "request": "995c1d80edd141d27d9535d9a62945b4a3b26b85651478fb8598806ac721d885",
+        "text": "15",
+        "finish": "stop",
+        "input_tokens": 105,
+        "output_tokens": 2
+      },
+      "compact": {
+        "request": "e2297a6c3ca2f66bb6452e76d9dce360d22ffdf4c1318e92e30a51f98b7f981e",
+        "text": "15",
+        "finish": "stop",
+        "input_tokens": 81,
+        "output_tokens": 2
+      }
+    },
+    "stamps": {
+      "full": {
+        "request": "4c5fd32bf67cfe3af3aecaa499d68a163957a47e366eded2cf24e18570294b41",
+        "text": "4",
+        "finish": "stop",
+        "input_tokens": 132,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "b4e9e29a1322af34b0004025167543accb2a3f0c327572cd687d25ea13cd4677",
+        "text": "2",
+        "finish": "stop",
+        "input_tokens": 107,
+        "output_tokens": 1
+      }
+    },
+    "charging": {
+      "full": {
+        "request": "7e1c359faaaef404136b01643959b26c0ccdb0ad6a8102aa43dcc28aecf58fcb",
+        "text": "4",
+        "finish": "stop",
+        "input_tokens": 85,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "7e1c359faaaef404136b01643959b26c0ccdb0ad6a8102aa43dcc28aecf58fcb",
+        "text": "4",
+        "finish": "stop",
+        "input_tokens": 85,
+        "output_tokens": 1
+      }
+    },
+    "receipts": {
+      "full": {
+        "request": "1c4d4488093af3edb21f6063012b2e8a878d9ddd3995fb0793a7e86c1205ab96",
+        "text": "12",
+        "finish": "stop",
+        "input_tokens": 96,
+        "output_tokens": 2
+      },
+      "compact": {
+        "request": "1c4d4488093af3edb21f6063012b2e8a878d9ddd3995fb0793a7e86c1205ab96",
+        "text": "12",
+        "finish": "stop",
+        "input_tokens": 96,
+        "output_tokens": 2
+      }
+    },
+    "slices": {
+      "full": {
+        "request": "f476bd3e9081af39082c25d3766e5e0d2814e3a2ca44cf2c07623b1d42f18495",
+        "text": "2",
+        "finish": "stop",
+        "input_tokens": 120,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "bef028f1955d5b6aa1f0b529fe03394e00e900698c90e30fd52366e6ddb38ad8",
+        "text": "2",
+        "finish": "stop",
+        "input_tokens": 88,
+        "output_tokens": 1
+      }
+    },
+    "loops": {
+      "full": {
+        "request": "14ea74cfada8e7ff0a14b92645324fde9464060a4faa0de74c2150c34e13afeb",
+        "text": "3",
+        "finish": "stop",
+        "input_tokens": 134,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "cd248057bf9c6b201ac759bca201873770c5d7399e077e40277964c6c764297c",
+        "text": "3",
+        "finish": "stop",
+        "input_tokens": 95,
+        "output_tokens": 1
+      }
+    },
+    "mapping": {
+      "full": {
+        "request": "675c15a1f990b8cf8ddadc215aa08499c658823f6962cd5a5984cfc3328e954f",
+        "text": "6",
+        "finish": "stop",
+        "input_tokens": 140,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "7bff61b06d580c496d47e34ea8f4113ba18667bc67c2b369f84008f5edac6708",
+        "text": "6",
+        "finish": "stop",
+        "input_tokens": 98,
+        "output_tokens": 1
+      }
+    },
+    "count": {
+      "full": {
+        "request": "d5d89f0de2d7e204270ca5bbdba95370e389b1dda966e708129b2a448e694b2a",
+        "text": "2",
+        "finish": "stop",
+        "input_tokens": 96,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "90c908e4db84aa61c4bf4246293d1467dc9bbb2b23de2bcca83a7b750845a1e8",
+        "text": "2",
+        "finish": "stop",
+        "input_tokens": 76,
+        "output_tokens": 1
+      }
+    },
+    "modulo": {
+      "full": {
+        "request": "edd8c1d211b88d1cfabf6387dd914b09528e4391b665eab00ecf88c480dd3d36",
+        "text": "1",
+        "finish": "stop",
+        "input_tokens": 77,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "edd8c1d211b88d1cfabf6387dd914b09528e4391b665eab00ecf88c480dd3d36",
+        "text": "1",
+        "finish": "stop",
+        "input_tokens": 77,
+        "output_tokens": 1
+      }
+    },
+    "filter": {
+      "full": {
+        "request": "3aa352e999f13782387704f53d8a570881062886f42809d30e0e8a7cbeffaa09",
+        "text": "7",
+        "finish": "stop",
+        "input_tokens": 96,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "3aa352e999f13782387704f53d8a570881062886f42809d30e0e8a7cbeffaa09",
+        "text": "7",
+        "finish": "stop",
+        "input_tokens": 96,
+        "output_tokens": 1
+      }
+    },
+    "alias": {
+      "full": {
+        "request": "265339a4074a5e11d2d2ee39762dc0f5197f43b5b46f4254eb9d6255736af72a",
+        "text": "4",
+        "finish": "stop",
+        "input_tokens": 124,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "a5617010fec6b120fec7403c75a2d85f62fd4123a6aa479f6fd7ec1a01ea86c6",
+        "text": "4",
+        "finish": "stop",
+        "input_tokens": 90,
+        "output_tokens": 1
+      }
+    },
+    "split": {
+      "full": {
+        "request": "9d2bf11fcfdb4b66215c21e3bb186f29e154b39a1a71d5fffe5bae85ccae569a",
+        "text": "3",
+        "finish": "stop",
+        "input_tokens": 106,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "e71f339bd62c24470d9ee31fbc1cdde613dad71b7b3acb701e0570878cc16b90",
+        "text": "3",
+        "finish": "stop",
+        "input_tokens": 81,
+        "output_tokens": 1
+      }
+    },
+    "set": {
+      "full": {
+        "request": "c93e8764d31354f2e731760b20d5aff8e8c9c631477c5495663f3853d9950a3b",
+        "text": "4",
+        "finish": "stop",
+        "input_tokens": 126,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "ace8440becd1de381cf336cfbc61bf8c6b8ec7a62f7a0713d171ce8ac7f6fcfc",
+        "text": "4",
+        "finish": "stop",
+        "input_tokens": 91,
+        "output_tokens": 1
+      }
+    },
+    "division": {
+      "full": {
+        "request": "c67a41f8afbdeb9041b6832dd423d4cbf11087620ebb13d346da3aa6c97a20b7",
+        "text": "14",
+        "finish": "stop",
+        "input_tokens": 106,
+        "output_tokens": 2
+      },
+      "compact": {
+        "request": "bccbb136587c329b24fdc98e915e5c34351ff991aaf454e4f2140948f320c0f4",
+        "text": "14",
+        "finish": "stop",
+        "input_tokens": 81,
+        "output_tokens": 2
+      }
+    },
+    "zip": {
+      "full": {
+        "request": "f393a454de01df57f098d66e36e3409b4a46ef5c0aa2fc0dc5cecc2d65a68229",
+        "text": "6",
+        "finish": "stop",
+        "input_tokens": 105,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "f393a454de01df57f098d66e36e3409b4a46ef5c0aa2fc0dc5cecc2d65a68229",
+        "text": "6",
+        "finish": "stop",
+        "input_tokens": 105,
+        "output_tokens": 1
+      }
+    },
+    "flagsum": {
+      "full": {
+        "request": "49b100344debe70ac0adeef65c7ed5d9c11b4d0ffaf44906c2105d28b5486349",
+        "text": "4",
+        "finish": "stop",
+        "input_tokens": 81,
+        "output_tokens": 1
+      },
+      "compact": {
+        "request": "49b100344debe70ac0adeef65c7ed5d9c11b4d0ffaf44906c2105d28b5486349",
+        "text": "4",
+        "finish": "stop",
+        "input_tokens": 81,
+        "output_tokens": 1
+      }
+    }
+  }
+}

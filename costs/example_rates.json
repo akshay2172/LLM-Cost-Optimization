@@ -1,0 +1,5 @@
+[
+  {"version":"fixture-reference-v1","provider":"lab","model":"reference","start":"2026-01-01T00:00:00Z","end":"2027-01-01T00:00:00Z","input":"2","output":"8","read":"0.5","write":"2.5"},
+  {"version":"fixture-small-v1","provider":"lab","model":"small","start":"2026-01-01T00:00:00Z","end":"2027-01-01T00:00:00Z","input":"0.5","output":"2"},
+  {"version":"fixture-embed-v1","provider":"lab","model":"encoder","start":"2026-01-01T00:00:00Z","end":"2027-01-01T00:00:00Z","input":"0.20","output":"0"}
+]
