@@ -93,6 +93,9 @@ class Meter:
     """One durable request reservation, with a separate line per dispatched attempt."""
 
     def __init__(self, accounting, request_id, principal, deployment):
+        self.cache = "bypass"
+        self.book = accounting.book
+        self.rerouted = False
         self.outbox = accounting.outbox
         self.request_id = UUID(request_id)
         self.started = datetime.now(UTC)
@@ -142,6 +145,16 @@ class Meter:
             raise Failure(503, "accounting_unavailable") from None
         self.dispatched = True
 
+    def switch(self, deployment):
+        self.rerouted = True
+        self.provider, self.model = deployment.provider, deployment.model
+        self.rate = self.book.find(self.provider, self.model, self.started)
+        self.card = self.rate
+
+    async def hit(self, kind):
+        await self._reserve()
+        self.cache = kind
+
     async def start(self):
         if not self.dispatched:
             await self._reserve()
@@ -188,12 +201,18 @@ class Meter:
             status = "demo" if demo else {"stop": "ok", "length": "truncated"}.get(finish, "failed")
             now = time.monotonic()
             self.end_attempt(status)
-            baseline = self.lines[-1] if status == "ok" else None
+            hit = self.cache in ("exact", "semantic")
+            if hit:
+                status = "ok"
+            baseline = self.lines[-1] if status == "ok" and not hit and not self.rerouted else None
             # A retried request has no directly observed one-call reference.
             # Use the final successful attempt as a labelled estimate for the full prompt.
             multiple = len(self.lines) > 1
             method = ("estimated" if multiple else "observed") if baseline else "no_credit"
+            if not baseline and status == "ok":
+                method = "missing"
             event = Event(
+                cache=self.cache,
                 tenant=self.tenant,
                 app=self.app,
                 request_id=self.request_id,

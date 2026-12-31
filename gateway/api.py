@@ -1,8 +1,8 @@
-"""Phase 6. This HTTP path has no Redis dependency and never replays an answer."""
+"""The chat path remains independent of the optional console sandbox."""
 
-import hashlib
 import time
 from contextlib import asynccontextmanager
+from pathlib import Path
 from typing import Annotated
 
 import httpx
@@ -10,14 +10,16 @@ from fastapi import Depends, FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
+from fastapi.staticfiles import StaticFiles
 
 from costs.capture import Accounting, Meter
 
+from .console import Console
 from .contracts import GatewayChat, Principal
 from .delivery import ChatEvents, json_error
-from .exchange import exchange
 from .limits import Limiter, Limits
 from .metadata import Metadata
+from .optimization import Optimizer, Options, dispatch
 from .providers import Deployment, Failure
 
 bearer = HTTPBearer(auto_error=False)
@@ -28,6 +30,8 @@ def create_app(
     deployments: dict[str, Deployment],
     transport: httpx.AsyncBaseTransport | None = None,
     *,
+    optimization: Options | None = None,
+    admin_key: str | None = None,
     accounting: Accounting | None = None,
     limits: Limits | None = None,
 ) -> FastAPI:
@@ -39,16 +43,20 @@ def create_app(
         ]:
             if not label.strip() or "\x00" in label or len(label) > 256:
                 raise ValueError("Invalid accounting identifier in gateway configuration")
-    registry = {hashlib.sha256(k.encode()).digest(): v for k, v in keys.items()}
+    optimizer = None
+    if optimization:
+        if "auto" in deployments:
+            raise ValueError("auto is reserved for automatic selection")
+        reference = deployments[optimization.reference]
+        optimizer = Optimizer(optimization, reference)
+        deployments = {"auto": reference, **deployments}
+    console = Console(keys, deployments, admin_key, accounting)
 
     async def authenticate(
+        request: Request,
         creds: Annotated[HTTPAuthorizationCredentials | None, Depends(bearer)],
     ):
-        token = creds.credentials if creds else ""
-        principal = registry.get(hashlib.sha256(token.encode()).digest())
-        if principal is None:
-            raise Failure(401, "invalid_credentials")
-        return principal
+        return console.authenticate(request, creds.credentials if creds else "")
 
     @asynccontextmanager
     async def lifespan(app: FastAPI):
@@ -60,11 +68,16 @@ def create_app(
         ) as client:
             app.state.client = client
             app.state.limiter = Limiter(limits or Limits())
-            yield
+            async with console.resources:
+                if optimizer and optimizer.db:
+                    console.resources.push_async_callback(optimizer.db.aclose)
+                yield
 
-    app = FastAPI(title="LLM Gateway | Phase 6", lifespan=lifespan)
+    app = FastAPI(title="LLM Gateway", lifespan=lifespan)
 
-    app.add_middleware(Metadata)
+    app.state.optimizer = optimizer
+    app.add_middleware(Metadata, console=console)
+    console.register(app, authenticate)
 
     @app.exception_handler(Failure)
     async def fail(request: Request, exc: Failure):
@@ -93,17 +106,23 @@ def create_app(
         deployment = deployments.get(payload.model)
         if deployment is None:
             raise Failure(400, "unknown_model_alias")
+        if request.state.allowed_alias and payload.model != request.state.allowed_alias:
+            raise Failure(403, "model_not_allowed")
+        request.state.optimizer = optimizer if payload.model == "auto" else None
+        request.state.alias = payload.model
+        request.state.model = deployment.model
         request.state.provider = deployment.provider
         meter = (
             Meter(accounting, request.state.request_id, principal, deployment)
             if accounting
             else None
         )
+        request.state.meter = meter
         if payload.stream:
             return ChatEvents(request, payload, deployment, principal.tenant, meter)
         finish = None
         try:
-            reply = await exchange(
+            reply = await dispatch(
                 request.app.state.client,
                 deployment,
                 payload,
@@ -122,7 +141,7 @@ def create_app(
             "id": "chatcmpl-" + request.state.request_id,
             "created": int(time.time()),
             "object": "chat.completion",
-            "model": deployment.model,
+            "model": request.state.model,
             "choices": [
                 {
                     "index": 0,
@@ -133,4 +152,7 @@ def create_app(
             "usage": reply.usage,
         }
 
+    dist = Path(__file__).resolve().parents[1] / "frontend" / "dist"
+    if (dist / "index.html").is_file():
+        app.mount("/", StaticFiles(directory=dist, html=True), name="console")
     return app

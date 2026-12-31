@@ -11,3 +11,6 @@ models/
 *.sqlite*
 *.db*
 private/
+
+frontend/node_modules/
+frontend/dist/

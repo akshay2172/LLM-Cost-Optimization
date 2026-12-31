@@ -9,6 +9,7 @@ from costs.capture import Accounting
 from .api import create_app
 from .contracts import Principal
 from .limits import Limits
+from .optimization import Options
 from .providers import DEMO, from_environment
 
 
@@ -19,7 +20,7 @@ def main():
         keys = {token: Principal(tenant="local", app="demo", subject="student", authz_epoch=1)}
         deployments = {"demo": DEMO}
         print(
-            "Local demo only. Paste this temporary token into /docs > Authorize:",
+            "Local demo only. Paste this temporary token at http://127.0.0.1:8000/ or /docs > Authorize:",
             flush=True,
         )
         print(token, flush=True)
@@ -31,7 +32,12 @@ def main():
         deployments = from_environment()
     uvicorn.run(
         create_app(
-            keys, deployments, accounting=Accounting.configured(), limits=Limits.configured()
+            keys,
+            deployments,
+            admin_key=os.getenv("GATEWAY_CONSOLE_ADMIN_KEY") if config else None,
+            optimization=Options.configured(deployments),
+            accounting=Accounting.configured(),
+            limits=Limits.configured(),
         ),
         host="127.0.0.1",
         port=8000,

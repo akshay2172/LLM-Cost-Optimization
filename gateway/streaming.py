@@ -56,7 +56,7 @@ class Decoder:
         self.finish = mapping[reason]
 
     def parse(self, frame: Frame):
-        if frame.data.strip() == "[DONE]" and self.provider == "openai":
+        if frame.data.strip() == "[DONE]" and self.provider in ("openai", "openrouter"):
             require(self.finish is not None and frame.event != "error")
             self.done = True
             return ""
@@ -96,11 +96,26 @@ class OpenAI(Decoder):
             self.record_usage(blob)
             self.seen_usage = True
             return ""
-        require(len(choices) == 1 and self.finish is None)
+        require(len(choices) == 1)
         item = choices[0]
+        if item.get("error") is not None:
+            stream_error(item)
         require(item.get("index", 0) == 0)
         delta = item.get("delta", {})
         require(isinstance(delta, dict) and delta.get("role", "assistant") == "assistant")
+        if self.finish is not None:
+            # OpenRouter may repeat the final reason on a content-free billing trailer.
+            require(
+                self.provider == "openrouter"
+                and not self.seen_usage
+                and item.get("finish_reason") == self.finish
+                and isinstance(blob.get("usage"), dict)
+                and delta.get("content") in ("", None)
+                and not any(value for key, value in delta.items() if key != "role")
+            )
+            self.record_usage(blob)
+            self.seen_usage = True
+            return ""
         if item.get("finish_reason") is not None and blob.get("usage") is not None:
             self.record_usage(blob)
         if delta.get("refusal") or item.get("finish_reason") == "content_filter":
@@ -227,9 +242,9 @@ class Gemini(Decoder):
 
 
 async def consume(provider: str, response: httpx.Response, emit: Emit, meter=None) -> Reply:
-    decoder = {"openai": OpenAI, "anthropic": Anthropic, "gemini": Gemini}[provider](
-        provider, meter
-    )
+    decoder = {"openai": OpenAI, "openrouter": OpenAI, "anthropic": Anthropic, "gemini": Gemini}[
+        provider
+    ](provider, meter)
     try:
         async for frame in frames(response):
             text = decoder.parse(frame)
