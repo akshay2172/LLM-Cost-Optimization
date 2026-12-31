@@ -186,7 +186,7 @@ def wire(deployment: Deployment, chat: Chat):
             url = url.removesuffix(":generateContent") + ":streamGenerateContent?alt=sse"
         else:
             body["stream"] = True
-            if deployment.provider == "openai":
+            if deployment.provider in ("openai", "openrouter"):
                 body["stream_options"] = {"include_usage": True}
     return url, headers, body
 

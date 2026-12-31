@@ -11,7 +11,8 @@ log = logging.getLogger("uvicorn.error")
 
 
 class Metadata:
-    def __init__(self, app):
+    def __init__(self, app, console=None):
+        self.console = console
         self.app = app
 
     async def __call__(self, scope, receive, send):
@@ -55,3 +56,5 @@ class Metadata:
                     duration_ms=round(1000 * (time.monotonic() - state["started"]), 2),
                 )
                 log.info(json.dumps(record))
+                if self.console and "principal" in state:
+                    self.console.record(state, record)

@@ -1,8 +1,62 @@
-# LLM cost gateway | Phase 7
+# Relay | LLM cost gateway
+
+A FastAPI gateway with a React and TypeScript console. Vite builds static assets that FastAPI serves on the same port. Swagger stays at [/docs](http://127.0.0.1:8000/docs).
+
+## Run the console
+
+Use Python 3.12 and Node.js 24 with npm. Run these commands in PowerShell from the project root. The virtual environment can be reused on later runs.
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+npm.cmd --prefix frontend ci
+npm.cmd --prefix frontend run build
+.\.venv\Scripts\python.exe -m gateway.local --openrouter
+```
+
+The launcher uses `OPENROUTER_API_KEY` if set. Otherwise it asks for it with a hidden terminal prompt. Go to [Relay](http://127.0.0.1:8000/) and paste the **temporary gateway token** printed by Python. Only the backend needs the provider key. Select `openrouter` for a real generation or `demo` for a fixed reply. The launcher defaults to `nvidia/nemotron-3-ultra-550b-a55b:free` unless `GATEWAY_OPENROUTER_MODEL` or `--model` selects another ID. Availability and pricing depend on the provider. Requests, including retries and follow-up history, can incur charges.
+
+On macOS or Linux substitute `python3.12`, `.venv/bin/python` and `npm`. Rebuild after editing the frontend and restart the gateway. A second web server is unnecessary.
+
+### Launch modes
+
+- `python -m gateway.local` runs the demo. Add `--openrouter` to enable a real model. The launcher creates a fresh local identity token on each start and ignores `GATEWAY_KEYS_JSON`. Add `--admin` only for a trusted operator of the local tenant.
+- `python -m gateway` retains the [existing configuration](PHASE1.md). With `GATEWAY_KEYS_JSON` set, configure OpenRouter with `OPENROUTER_API_KEY` and `GATEWAY_OPENROUTER_MODEL`. For admin access set `GATEWAY_CONSOLE_ADMIN_KEY` to **one existing gateway token**. That token can view tenant-wide live totals, issue temporary chat keys and manage synthetic fixtures. Without this setting every configured token has ordinary access.
+- Use a single worker on loopback. Never publish the terminal token. The browser holds the session and conversation in memory. Reload or disconnect to clear them. Switching models starts a new conversation. The server retains up to 200 recent request metadata records per tenant, application, subject and authorization epoch in worker memory. Chat text stays out of this log. Provider retention depends on your provider.
+
+### Tools in the console
+
+- **Playground** renders Markdown, math, tables and highlighted code. Try streaming and buffered responses, copy code, stop a stream or retry. A length warning means output was truncated. Retry sends another request. Failed or stopped exchanges are excluded from follow-up context.
+- **Analytics and request log** show measured latency, time to first text, finish reason, usage, retries and rate-card estimates when available. A dash means unavailable. `X-Cache: bypass` is expected. Live chat always calls the selected deployment, except the local demo. This release makes no live savings claim.
+- **Policy lab** replays recorded development cases using both encoder options, your current [cache](cache_lab/policy.py) and [routing](routing_lab/policy.py) functions, and the existing compression variants. Change the cutoff and run the comparison to inspect false hits. Threshold changes only affect the diagnostic cosine baseline. The starter policies abstain. Restart after editing Python. Keep the holdout separate for evaluation.
+- **API access** provides a Python example. Set `GATEWAY_TOKEN` in the calling process. Admins can issue up to 20 temporary, single-alias chat keys for 1–1440 minutes. They share the issuer's identity, billing and rate limits. Revocation blocks new requests. Keys expire on restart and cannot use console endpoints.
+
+### Optional Redis and PostgreSQL
+
+Use the isolated local databases described in [Phase 4](PHASE4.md). Set the applicable variables before starting the gateway. Replace the sample DSN when using your own database.
+
+```powershell
+$env:REDIS_URL = 'redis://127.0.0.1:6379/0'
+$env:COST_DATABASE_URL = 'postgresql://gateway_lab:local_demo@127.0.0.1:55432/gateway'
+$env:GATEWAY_COST_OUTBOX = 'private/usage.sqlite3'
+.\.venv\Scripts\python.exe -m costs init
+.\.venv\Scripts\python.exe -m gateway.local --openrouter --admin
+```
+
+Redis Search is needed only for the sandbox. Load two server-defined fixtures, inspect their deadlines, quarantine one or invalidate the scope. Reloading examples replaces only the sandbox. It uses a unique index, synthetic vectors and temporary entries. Stop the server normally for index cleanup. There is no endpoint for uploading arbitrary answers.
+
+For daily reports run `.\.venv\Scripts\python.exe -m costs flush` from the same directory with the same database and outbox environment variables, then refresh Analytics. PostgreSQL shows up to 30 reported UTC days of tenant-wide `live` events. Set `GATEWAY_COST_RATES` to your verified rate book for estimates. Unpriced attempts, missing baselines or unallocated overhead can make net savings unknown. The ledger includes embedding charges when present. [Accounting details](PHASE4.md).
+
+### Verification
+
+Run `python -m pytest -q` and `python -m pytest -q exercises/safety_spec.py`. The Redis tests require `REDIS_URL` and the PostgreSQL tests require a disposable environment with `TEST_COST_DATABASE_URL`. OpenRouter integration tests use a mock transport. Build the UI using the commands above for type checking and bundling.
+
+## Phase 7 migration results
+
 
 **The Redis migration worked. Semantic serving stays off.** Two 384-dimensional encoders returned the same nearest FAQ on all 84 held-out non-exact questions. At a fixed cosine cutoff of 0.92, seven decisions changed. One change would have reused a three-tile answer for a four-tile request.
 
-This cumulative release covers problem 13. It includes the complete Phase 6 gateway and labs. Extract into a new folder. Preserve your own edits to [cache_lab/policy.py](cache_lab/policy.py) and [routing_lab/policy.py](routing_lab/policy.py). Their starter versions and the HTTP gateway are unchanged. All migration work happens in an isolated lab. No request to the gateway can switch indexes, admit an answer or trigger an embedding job.
+This cumulative release covers problem 13. It includes the complete Phase 6 gateway and labs. Extract into a new folder. Preserve your own edits to [cache_lab/policy.py](cache_lab/policy.py) and [routing_lab/policy.py](routing_lab/policy.py). The starter policy functions remain available for your exercises. All migration work happens in an isolated lab. No request to the gateway can switch indexes, admit an answer or trigger an embedding job.
 
 ## First run
 
